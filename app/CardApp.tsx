@@ -231,7 +231,9 @@ export function CardApp() {
       .filter((item) => item.card.name === card.name)
       .reduce((sum, item) => sum + item.count, 0);
 
-    if (sameName >= 3) return notify(`同名卡“${card.name}”最多放入 3 张`);
+    if (bucket !== "tactics" && sameName >= 3) {
+      return notify(`同名卡“${card.name}”最多放入 3 张`);
+    }
     if (bucket === "commander" && totals.commander >= 1) {
       return notify("统帅区只能放入 1 张牌");
     }
