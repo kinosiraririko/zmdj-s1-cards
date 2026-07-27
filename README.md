@@ -1,5 +1,10 @@
 # 正面对决 S1 卡查与组牌
 
+## GitHub Pages
+
+推送到 GitHub 的 `main` 分支后，`.github/workflows/pages.yml` 会自动构建并发布
+静态页面。仓库 Settings → Pages 的 Source 需要设置为 `GitHub Actions`。
+
 ## 使用方式
 
 双击 `打开卡查工具.cmd`，等待约 3 秒，浏览器会自动打开：

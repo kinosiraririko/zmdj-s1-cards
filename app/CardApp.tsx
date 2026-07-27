@@ -29,6 +29,7 @@ const cards = cardsData as Card[];
 const colors = ["全部", "风", "林", "火", "山", "雷", "阴"];
 const types = ["全部", "角色", "锦囊", "装备", "阵略", "统帅", "兵法"];
 const costs = ["全部", "1", "2", "3", "4", "5", "6", "7", "8", "无费"];
+const publicBaseUrl = import.meta.env.BASE_URL;
 
 const colorClass: Record<string, string> = {
   风: "wind",
@@ -45,6 +46,10 @@ const emptyFilters: Filters = {
   cost: "全部",
   type: "全部",
 };
+
+function cardImageUrl(source: string) {
+  return `${publicBaseUrl}${source.replace(/^\/+/, "")}`;
+}
 
 function bucketFor(card: Card) {
   if (card.type === "统帅") return "commander";
@@ -275,7 +280,7 @@ async function createDeckThumbnail(
     y += sectionHeaderHeight;
 
     const images = await Promise.all(
-      section.items.map(({ card }) => loadCardImage(card.image)),
+      section.items.map(({ card }) => loadCardImage(cardImageUrl(card.image))),
     );
 
     section.items.forEach(({ card, count }, index) => {
@@ -568,7 +573,7 @@ export function CardApp() {
                 deckCards.map(({ card, count }) => (
                   <div className="deck-row" key={card.id}>
                     <button className="deck-card-name" onClick={() => setSelected(card)}>
-                      <img src={card.image} alt="" />
+                      <img src={cardImageUrl(card.image)} alt="" />
                       <span>
                         <strong>{card.name}</strong>
                         <small>
@@ -610,7 +615,7 @@ export function CardApp() {
             >
               ×
             </button>
-            <img src={selected.image} alt={selected.name} />
+            <img src={cardImageUrl(selected.image)} alt={selected.name} />
             <div className="modal-info">
               <span className={`color-badge ${colorClass[selected.color]}`}>
                 {selected.color}
@@ -694,7 +699,7 @@ function CardGrid({
       {cards.map((card) => (
         <article className="card-tile" key={card.id}>
           <button className="card-image-button" onClick={() => onSelect(card)}>
-            <img src={card.image} alt={card.name} loading="lazy" />
+            <img src={cardImageUrl(card.image)} alt={card.name} loading="lazy" />
             <span className={`card-color ${colorClass[card.color]}`}>{card.color}</span>
             {deck[card.id] ? <strong className="in-deck">×{deck[card.id]}</strong> : null}
           </button>
