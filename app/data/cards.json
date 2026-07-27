@@ -5,7 +5,7 @@
     "color": "山",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/风/001_登锋·张辽.jpg",
+    "image": "/cards/风/001_登锋·张辽.webp",
     "series": "至臻传说"
   },
   {
@@ -14,7 +14,7 @@
     "color": "山",
     "cost": 8,
     "type": "角色",
-    "image": "/cards/风/002_飞将·吕布.jpg",
+    "image": "/cards/风/002_飞将·吕布.webp",
     "series": "至臻传说"
   },
   {
@@ -23,7 +23,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/001_将门虎女·关银屏.jpg",
+    "image": "/cards/林/001_将门虎女·关银屏.webp",
     "series": "至臻传说"
   },
   {
@@ -32,7 +32,7 @@
     "color": "林",
     "cost": 8,
     "type": "角色",
-    "image": "/cards/林/002_武圣·关羽.jpg",
+    "image": "/cards/林/002_武圣·关羽.webp",
     "series": "至臻传说"
   },
   {
@@ -41,7 +41,7 @@
     "color": "火",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/火/001_兵行险招·法正.jpg",
+    "image": "/cards/火/001_兵行险招·法正.webp",
     "series": "至臻传说"
   },
   {
@@ -50,7 +50,7 @@
     "color": "火",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/火/002_小霸王·孙策.jpg",
+    "image": "/cards/火/002_小霸王·孙策.webp",
     "series": "至臻传说"
   },
   {
@@ -59,7 +59,7 @@
     "color": "风",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/山/001_绝世舞姬·貂蝉.jpg",
+    "image": "/cards/山/001_绝世舞姬·貂蝉.webp",
     "series": "至臻传说"
   },
   {
@@ -68,7 +68,7 @@
     "color": "风",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/山/002_江东铁壁·徐盛.jpg",
+    "image": "/cards/山/002_江东铁壁·徐盛.webp",
     "series": "至臻传说"
   },
   {
@@ -77,7 +77,7 @@
     "color": "阴",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/阴/001_筹策万全·戏志才.jpg",
+    "image": "/cards/阴/001_筹策万全·戏志才.webp",
     "series": "至臻传说"
   },
   {
@@ -86,7 +86,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/002_宫闱骄主·孙鲁班.jpg",
+    "image": "/cards/阴/002_宫闱骄主·孙鲁班.webp",
     "series": "至臻传说"
   },
   {
@@ -95,7 +95,7 @@
     "color": "雷",
     "cost": 7,
     "type": "角色",
-    "image": "/cards/雷/001_虎豹之首·曹纯.jpg",
+    "image": "/cards/雷/001_虎豹之首·曹纯.webp",
     "series": "至臻传说"
   },
   {
@@ -104,7 +104,7 @@
     "color": "雷",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/雷/002_燎原镇乱·皇甫嵩.jpg",
+    "image": "/cards/雷/002_燎原镇乱·皇甫嵩.webp",
     "series": "至臻传说"
   },
   {
@@ -113,7 +113,7 @@
     "color": "山",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/风/003_归隐的杰女·黄月英.jpg",
+    "image": "/cards/风/003_归隐的杰女·黄月英.webp",
     "series": "水墨传世"
   },
   {
@@ -122,7 +122,7 @@
     "color": "山",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/风/004_先登·乐进.jpg",
+    "image": "/cards/风/004_先登·乐进.webp",
     "series": "水墨传世"
   },
   {
@@ -131,7 +131,7 @@
     "color": "山",
     "cost": 2,
     "type": "装备",
-    "image": "/cards/风/005_回旋镖.jpg",
+    "image": "/cards/风/005_回旋镖.webp",
     "series": "水墨传世"
   },
   {
@@ -140,7 +140,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/003_梦玉人引·甄姬.jpg",
+    "image": "/cards/林/003_梦玉人引·甄姬.webp",
     "series": "水墨传世"
   },
   {
@@ -149,7 +149,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/004_杯酒弄权·何太后.jpg",
+    "image": "/cards/林/004_杯酒弄权·何太后.webp",
     "series": "水墨传世"
   },
   {
@@ -158,7 +158,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/005_马失前蹄.jpg",
+    "image": "/cards/林/005_马失前蹄.webp",
     "series": "水墨传世"
   },
   {
@@ -167,7 +167,7 @@
     "color": "火",
     "cost": 2,
     "type": "阵略",
-    "image": "/cards/火/003_二虎疾袭.jpg",
+    "image": "/cards/火/003_二虎疾袭.webp",
     "series": "水墨传世"
   },
   {
@@ -176,7 +176,7 @@
     "color": "火",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/火/004_凤雏·庞统.jpg",
+    "image": "/cards/火/004_凤雏·庞统.webp",
     "series": "水墨传世"
   },
   {
@@ -185,7 +185,7 @@
     "color": "火",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/火/005_夜袭仇敌·张绣.jpg",
+    "image": "/cards/火/005_夜袭仇敌·张绣.webp",
     "series": "水墨传世"
   },
   {
@@ -194,7 +194,7 @@
     "color": "风",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/山/003_妙手除疴·华佗.jpg",
+    "image": "/cards/山/003_妙手除疴·华佗.webp",
     "series": "水墨传世"
   },
   {
@@ -203,7 +203,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/004_回马枪.jpg",
+    "image": "/cards/山/004_回马枪.webp",
     "series": "水墨传世"
   },
   {
@@ -212,7 +212,7 @@
     "color": "风",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/山/005_才女·蔡文姬.jpg",
+    "image": "/cards/山/005_才女·蔡文姬.webp",
     "series": "水墨传世"
   },
   {
@@ -221,7 +221,7 @@
     "color": "阴",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/阴/003_食民壮己·张曼成.jpg",
+    "image": "/cards/阴/003_食民壮己·张曼成.webp",
     "series": "水墨传世"
   },
   {
@@ -230,7 +230,7 @@
     "color": "阴",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/阴/004_抹书间敌.jpg",
+    "image": "/cards/阴/004_抹书间敌.webp",
     "series": "水墨传世"
   },
   {
@@ -239,7 +239,7 @@
     "color": "雷",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/雷/003_忠勇相促·陈到.jpg",
+    "image": "/cards/雷/003_忠勇相促·陈到.webp",
     "series": "水墨传世"
   },
   {
@@ -248,7 +248,7 @@
     "color": "阴",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/阴/005_攻心毒计·吕蒙.jpg",
+    "image": "/cards/阴/005_攻心毒计·吕蒙.webp",
     "series": "水墨传世"
   },
   {
@@ -257,7 +257,7 @@
     "color": "雷",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/雷/004_雷轰电掣.jpg",
+    "image": "/cards/雷/004_雷轰电掣.webp",
     "series": "水墨传世"
   },
   {
@@ -266,7 +266,7 @@
     "color": "雷",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/雷/005_才节双全·徐氏.jpg",
+    "image": "/cards/雷/005_才节双全·徐氏.webp",
     "series": "水墨传世"
   },
   {
@@ -275,7 +275,7 @@
     "color": "雷",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/雷/006_燎原镇乱·皇甫嵩_2.jpg",
+    "image": "/cards/雷/006_燎原镇乱·皇甫嵩_2.webp",
     "series": "原画"
   },
   {
@@ -284,7 +284,7 @@
     "color": "雷",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/雷/007_蛮牛骑士·孟获.jpg",
+    "image": "/cards/雷/007_蛮牛骑士·孟获.webp",
     "series": "原画"
   },
   {
@@ -293,7 +293,7 @@
     "color": "雷",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/雷/008_觅财猛进·鲍鸿.jpg",
+    "image": "/cards/雷/008_觅财猛进·鲍鸿.webp",
     "series": "原画"
   },
   {
@@ -302,7 +302,7 @@
     "color": "雷",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/雷/009_咆哮的勇士.jpg",
+    "image": "/cards/雷/009_咆哮的勇士.webp",
     "series": "原画"
   },
   {
@@ -311,7 +311,7 @@
     "color": "雷",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/雷/010_披星踏浪·甘宁.jpg",
+    "image": "/cards/雷/010_披星踏浪·甘宁.webp",
     "series": "原画"
   },
   {
@@ -320,7 +320,7 @@
     "color": "雷",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/雷/011_任侠·史涣.jpg",
+    "image": "/cards/雷/011_任侠·史涣.webp",
     "series": "原画"
   },
   {
@@ -329,7 +329,7 @@
     "color": "雷",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/雷/012_三足鼎立.jpg",
+    "image": "/cards/雷/012_三足鼎立.webp",
     "series": "原画"
   },
   {
@@ -338,7 +338,7 @@
     "color": "雷",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/雷/013_善战甲士.jpg",
+    "image": "/cards/雷/013_善战甲士.webp",
     "series": "原画"
   },
   {
@@ -347,7 +347,7 @@
     "color": "雷",
     "cost": 2,
     "type": "阵略",
-    "image": "/cards/雷/014_声若惊雷.jpg",
+    "image": "/cards/雷/014_声若惊雷.webp",
     "series": "原画"
   },
   {
@@ -356,7 +356,7 @@
     "color": "雷",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/雷/015_守正出奇·霍峻.jpg",
+    "image": "/cards/雷/015_守正出奇·霍峻.webp",
     "series": "原画"
   },
   {
@@ -365,7 +365,7 @@
     "color": "雷",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/雷/016_双弓神威·沙摩柯.jpg",
+    "image": "/cards/雷/016_双弓神威·沙摩柯.webp",
     "series": "原画"
   },
   {
@@ -374,7 +374,7 @@
     "color": "雷",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/雷/017_天威.jpg",
+    "image": "/cards/雷/017_天威.webp",
     "series": "原画"
   },
   {
@@ -383,7 +383,7 @@
     "color": "雷",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/雷/018_武略壮健·蹇硕.jpg",
+    "image": "/cards/雷/018_武略壮健·蹇硕.webp",
     "series": "原画"
   },
   {
@@ -392,7 +392,7 @@
     "color": "雷",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/雷/019_陷阵死士.jpg",
+    "image": "/cards/雷/019_陷阵死士.webp",
     "series": "原画"
   },
   {
@@ -401,7 +401,7 @@
     "color": "雷",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/雷/020_骁勇传令兵.jpg",
+    "image": "/cards/雷/020_骁勇传令兵.webp",
     "series": "原画"
   },
   {
@@ -410,7 +410,7 @@
     "color": "雷",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/雷/021_耀武骑兵.jpg",
+    "image": "/cards/雷/021_耀武骑兵.webp",
     "series": "原画"
   },
   {
@@ -419,7 +419,7 @@
     "color": "雷",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/雷/022_夜不能寐·丁尚涴.jpg",
+    "image": "/cards/雷/022_夜不能寐·丁尚涴.webp",
     "series": "原画"
   },
   {
@@ -428,7 +428,7 @@
     "color": "雷",
     "cost": 4,
     "type": "阵略",
-    "image": "/cards/雷/023_愈战愈勇.jpg",
+    "image": "/cards/雷/023_愈战愈勇.webp",
     "series": "原画"
   },
   {
@@ -437,7 +437,7 @@
     "color": "雷",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/雷/024_震慑.jpg",
+    "image": "/cards/雷/024_震慑.webp",
     "series": "原画"
   },
   {
@@ -446,7 +446,7 @@
     "color": "雷",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/雷/025_忠勇相济·陈到.jpg",
+    "image": "/cards/雷/025_忠勇相济·陈到.webp",
     "series": "原画"
   },
   {
@@ -455,7 +455,7 @@
     "color": "雷",
     "cost": null,
     "type": "兵法",
-    "image": "/cards/雷/026_雷兵法.jpg",
+    "image": "/cards/雷/026_雷兵法.webp",
     "series": "原画"
   },
   {
@@ -464,7 +464,7 @@
     "color": "雷",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/雷/027_奔战万里·吴懿.jpg",
+    "image": "/cards/雷/027_奔战万里·吴懿.webp",
     "series": "原画"
   },
   {
@@ -473,7 +473,7 @@
     "color": "雷",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/雷/028_才节双全·徐氏_2.jpg",
+    "image": "/cards/雷/028_才节双全·徐氏_2.webp",
     "series": "原画"
   },
   {
@@ -482,7 +482,7 @@
     "color": "雷",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/雷/029_驰卫·曹昂.jpg",
+    "image": "/cards/雷/029_驰卫·曹昂.webp",
     "series": "原画"
   },
   {
@@ -491,7 +491,7 @@
     "color": "雷",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/雷/030_驰卫·曹昂_2.jpg",
+    "image": "/cards/雷/030_驰卫·曹昂_2.webp",
     "series": "原画"
   },
   {
@@ -500,7 +500,7 @@
     "color": "雷",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/雷/031_冲锋长枪兵.jpg",
+    "image": "/cards/雷/031_冲锋长枪兵.webp",
     "series": "原画"
   },
   {
@@ -509,7 +509,7 @@
     "color": "雷",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/雷/032_帝威·刘宏.jpg",
+    "image": "/cards/雷/032_帝威·刘宏.webp",
     "series": "原画"
   },
   {
@@ -518,7 +518,7 @@
     "color": "雷",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/雷/033_帝威·刘宏_2.jpg",
+    "image": "/cards/雷/033_帝威·刘宏_2.webp",
     "series": "原画"
   },
   {
@@ -527,7 +527,7 @@
     "color": "雷",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/雷/034_东汉铁壁·朱儁.jpg",
+    "image": "/cards/雷/034_东汉铁壁·朱儁.webp",
     "series": "原画"
   },
   {
@@ -536,7 +536,7 @@
     "color": "雷",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/雷/035_斗志高昂.jpg",
+    "image": "/cards/雷/035_斗志高昂.webp",
     "series": "原画"
   },
   {
@@ -545,7 +545,7 @@
     "color": "雷",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/雷/036_宫廷舞女.jpg",
+    "image": "/cards/雷/036_宫廷舞女.webp",
     "series": "原画"
   },
   {
@@ -554,7 +554,7 @@
     "color": "雷",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/雷/037_孤胆独锋·凌操.jpg",
+    "image": "/cards/雷/037_孤胆独锋·凌操.webp",
     "series": "原画"
   },
   {
@@ -563,7 +563,7 @@
     "color": "雷",
     "cost": 7,
     "type": "角色",
-    "image": "/cards/雷/038_悍勇全刚·兀突骨.jpg",
+    "image": "/cards/雷/038_悍勇全刚·兀突骨.webp",
     "series": "原画"
   },
   {
@@ -572,7 +572,7 @@
     "color": "雷",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/雷/039_虎豹良驹.jpg",
+    "image": "/cards/雷/039_虎豹良驹.webp",
     "series": "原画"
   },
   {
@@ -581,7 +581,7 @@
     "color": "雷",
     "cost": 7,
     "type": "角色",
-    "image": "/cards/雷/040_虎豹之首·曹纯_2.jpg",
+    "image": "/cards/雷/040_虎豹之首·曹纯_2.webp",
     "series": "原画"
   },
   {
@@ -590,7 +590,7 @@
     "color": "雷",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/雷/041_虎骑骁将·曹真.jpg",
+    "image": "/cards/雷/041_虎骑骁将·曹真.webp",
     "series": "原画"
   },
   {
@@ -599,7 +599,7 @@
     "color": "雷",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/雷/042_尽职厩夫.jpg",
+    "image": "/cards/雷/042_尽职厩夫.webp",
     "series": "原画"
   },
   {
@@ -608,7 +608,7 @@
     "color": "雷",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/雷/043_锦帆军.jpg",
+    "image": "/cards/雷/043_锦帆军.webp",
     "series": "原画"
   },
   {
@@ -617,7 +617,7 @@
     "color": "雷",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/雷/044_劲弩射手.jpg",
+    "image": "/cards/雷/044_劲弩射手.webp",
     "series": "原画"
   },
   {
@@ -626,7 +626,7 @@
     "color": "雷",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/雷/045_惊雷乍响.jpg",
+    "image": "/cards/雷/045_惊雷乍响.webp",
     "series": "原画"
   },
   {
@@ -635,7 +635,7 @@
     "color": "雷",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/雷/046_精神焕发.jpg",
+    "image": "/cards/雷/046_精神焕发.webp",
     "series": "原画"
   },
   {
@@ -644,7 +644,7 @@
     "color": "雷",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/雷/047_骏马.jpg",
+    "image": "/cards/雷/047_骏马.webp",
     "series": "原画"
   },
   {
@@ -653,7 +653,7 @@
     "color": "雷",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/雷/048_雷轰电掣_2.jpg",
+    "image": "/cards/雷/048_雷轰电掣_2.webp",
     "series": "原画"
   },
   {
@@ -662,7 +662,7 @@
     "color": "雷",
     "cost": 1,
     "type": "阵略",
-    "image": "/cards/雷/049_雷霆万钧.jpg",
+    "image": "/cards/雷/049_雷霆万钧.webp",
     "series": "原画"
   },
   {
@@ -671,7 +671,7 @@
     "color": "雷",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/雷/050_雷霆之势.jpg",
+    "image": "/cards/雷/050_雷霆之势.webp",
     "series": "原画"
   },
   {
@@ -680,7 +680,7 @@
     "color": "阴",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/阴/006_请君献头.jpg",
+    "image": "/cards/阴/006_请君献头.webp",
     "series": "原画"
   },
   {
@@ -689,7 +689,7 @@
     "color": "阴",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/阴/007_食民壮己·张曼成_2.jpg",
+    "image": "/cards/阴/007_食民壮己·张曼成_2.webp",
     "series": "原画"
   },
   {
@@ -698,7 +698,7 @@
     "color": "阴",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/阴/008_士族打手.jpg",
+    "image": "/cards/阴/008_士族打手.webp",
     "series": "原画"
   },
   {
@@ -707,7 +707,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/009_嗜血凶斧·高升.jpg",
+    "image": "/cards/阴/009_嗜血凶斧·高升.webp",
     "series": "原画"
   },
   {
@@ -716,7 +716,7 @@
     "color": "阴",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/阴/010_太守门客.jpg",
+    "image": "/cards/阴/010_太守门客.webp",
     "series": "原画"
   },
   {
@@ -725,7 +725,7 @@
     "color": "阴",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/阴/011_挑拨离间.jpg",
+    "image": "/cards/阴/011_挑拨离间.webp",
     "series": "原画"
   },
   {
@@ -734,7 +734,7 @@
     "color": "阴",
     "cost": 6,
     "type": "锦囊",
-    "image": "/cards/阴/012_亡人自存.jpg",
+    "image": "/cards/阴/012_亡人自存.webp",
     "series": "原画"
   },
   {
@@ -743,7 +743,7 @@
     "color": "阴",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/阴/013_亡天·张角.jpg",
+    "image": "/cards/阴/013_亡天·张角.webp",
     "series": "原画"
   },
   {
@@ -752,7 +752,7 @@
     "color": "阴",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/阴/014_亡天·张角_2.jpg",
+    "image": "/cards/阴/014_亡天·张角_2.webp",
     "series": "原画"
   },
   {
@@ -761,7 +761,7 @@
     "color": "阴",
     "cost": 2,
     "type": "阵略",
-    "image": "/cards/阴/015_献酒荐色.jpg",
+    "image": "/cards/阴/015_献酒荐色.webp",
     "series": "原画"
   },
   {
@@ -770,7 +770,7 @@
     "color": "阴",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/阴/016_向死而生·张宁.jpg",
+    "image": "/cards/阴/016_向死而生·张宁.webp",
     "series": "原画"
   },
   {
@@ -779,7 +779,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/017_夜隐无痕·胡车儿.jpg",
+    "image": "/cards/阴/017_夜隐无痕·胡车儿.webp",
     "series": "原画"
   },
   {
@@ -788,7 +788,7 @@
     "color": "阴",
     "cost": 5,
     "type": "锦囊",
-    "image": "/cards/阴/018_以逸待劳.jpg",
+    "image": "/cards/阴/018_以逸待劳.webp",
     "series": "原画"
   },
   {
@@ -797,7 +797,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/019_隐蔽弓手.jpg",
+    "image": "/cards/阴/019_隐蔽弓手.webp",
     "series": "原画"
   },
   {
@@ -806,7 +806,7 @@
     "color": "阴",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/阴/020_有来无回.jpg",
+    "image": "/cards/阴/020_有来无回.webp",
     "series": "原画"
   },
   {
@@ -815,7 +815,7 @@
     "color": "阴",
     "cost": 7,
     "type": "角色",
-    "image": "/cards/阴/021_月下魅影·邹氏.jpg",
+    "image": "/cards/阴/021_月下魅影·邹氏.webp",
     "series": "原画"
   },
   {
@@ -824,7 +824,7 @@
     "color": "阴",
     "cost": 5,
     "type": "锦囊",
-    "image": "/cards/阴/022_诈死现身.jpg",
+    "image": "/cards/阴/022_诈死现身.webp",
     "series": "原画"
   },
   {
@@ -833,7 +833,7 @@
     "color": "阴",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/阴/023_智取威虎·黄祖.jpg",
+    "image": "/cards/阴/023_智取威虎·黄祖.webp",
     "series": "原画"
   },
   {
@@ -842,7 +842,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/024_壮烈激词·王朗.jpg",
+    "image": "/cards/阴/024_壮烈激词·王朗.webp",
     "series": "原画"
   },
   {
@@ -851,7 +851,7 @@
     "color": "阴",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/阴/025_阻关毒将·卞喜.jpg",
+    "image": "/cards/阴/025_阻关毒将·卞喜.webp",
     "series": "原画"
   },
   {
@@ -860,7 +860,7 @@
     "color": "阴",
     "cost": null,
     "type": "兵法",
-    "image": "/cards/阴/026_阴兵法.jpg",
+    "image": "/cards/阴/026_阴兵法.webp",
     "series": "原画"
   },
   {
@@ -869,7 +869,7 @@
     "color": "阴",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/阴/027_霸道悍将·潘璋.jpg",
+    "image": "/cards/阴/027_霸道悍将·潘璋.webp",
     "series": "原画"
   },
   {
@@ -878,7 +878,7 @@
     "color": "阴",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/阴/028_谗佞专权·黄皓.jpg",
+    "image": "/cards/阴/028_谗佞专权·黄皓.webp",
     "series": "原画"
   },
   {
@@ -887,7 +887,7 @@
     "color": "阴",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/阴/029_筹策万全·戏志才_2.jpg",
+    "image": "/cards/阴/029_筹策万全·戏志才_2.webp",
     "series": "原画"
   },
   {
@@ -896,7 +896,7 @@
     "color": "阴",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/阴/030_毒烟弥漫.jpg",
+    "image": "/cards/阴/030_毒烟弥漫.webp",
     "series": "原画"
   },
   {
@@ -905,7 +905,7 @@
     "color": "阴",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/阴/031_负地矜才·马谡.jpg",
+    "image": "/cards/阴/031_负地矜才·马谡.webp",
     "series": "原画"
   },
   {
@@ -914,7 +914,7 @@
     "color": "阴",
     "cost": 1,
     "type": "阵略",
-    "image": "/cards/阴/032_赶尽杀绝.jpg",
+    "image": "/cards/阴/032_赶尽杀绝.webp",
     "series": "原画"
   },
   {
@@ -923,7 +923,7 @@
     "color": "阴",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/阴/033_攻心毒计·吕蒙_2.jpg",
+    "image": "/cards/阴/033_攻心毒计·吕蒙_2.webp",
     "series": "原画"
   },
   {
@@ -932,7 +932,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/034_宫闱骄主·孙鲁班_2.jpg",
+    "image": "/cards/阴/034_宫闱骄主·孙鲁班_2.webp",
     "series": "原画"
   },
   {
@@ -941,7 +941,7 @@
     "color": "阴",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/阴/035_鬼才·郭嘉.jpg",
+    "image": "/cards/阴/035_鬼才·郭嘉.webp",
     "series": "原画"
   },
   {
@@ -950,7 +950,7 @@
     "color": "阴",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/阴/036_鬼才·郭嘉_2.jpg",
+    "image": "/cards/阴/036_鬼才·郭嘉_2.webp",
     "series": "原画"
   },
   {
@@ -959,7 +959,7 @@
     "color": "阴",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/阴/037_黑山马贼.jpg",
+    "image": "/cards/阴/037_黑山马贼.webp",
     "series": "原画"
   },
   {
@@ -968,7 +968,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/038_黄巾祭司.jpg",
+    "image": "/cards/阴/038_黄巾祭司.webp",
     "series": "原画"
   },
   {
@@ -977,7 +977,7 @@
     "color": "阴",
     "cost": 3,
     "type": "装备",
-    "image": "/cards/阴/039_黄巾令旗.jpg",
+    "image": "/cards/阴/039_黄巾令旗.webp",
     "series": "原画"
   },
   {
@@ -986,7 +986,7 @@
     "color": "阴",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/阴/040_黄巾细作.jpg",
+    "image": "/cards/阴/040_黄巾细作.webp",
     "series": "原画"
   },
   {
@@ -995,7 +995,7 @@
     "color": "阴",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/阴/041_黄巾医师.jpg",
+    "image": "/cards/阴/041_黄巾医师.webp",
     "series": "原画"
   },
   {
@@ -1004,7 +1004,7 @@
     "color": "阴",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/阴/042_祸国殃民·岑昏.jpg",
+    "image": "/cards/阴/042_祸国殃民·岑昏.webp",
     "series": "原画"
   },
   {
@@ -1013,7 +1013,7 @@
     "color": "阴",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/阴/043_祸乱人心.jpg",
+    "image": "/cards/阴/043_祸乱人心.webp",
     "series": "原画"
   },
   {
@@ -1022,7 +1022,7 @@
     "color": "阴",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/阴/044_集众布道·张楚.jpg",
+    "image": "/cards/阴/044_集众布道·张楚.webp",
     "series": "原画"
   },
   {
@@ -1031,7 +1031,7 @@
     "color": "阴",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/阴/045_劫粮草寇.jpg",
+    "image": "/cards/阴/045_劫粮草寇.webp",
     "series": "原画"
   },
   {
@@ -1040,7 +1040,7 @@
     "color": "阴",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/阴/046_马跃檀溪的卢口.jpg",
+    "image": "/cards/阴/046_马跃檀溪的卢口.webp",
     "series": "原画"
   },
   {
@@ -1049,7 +1049,7 @@
     "color": "阴",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/阴/047_梦中杀人.jpg",
+    "image": "/cards/阴/047_梦中杀人.webp",
     "series": "原画"
   },
   {
@@ -1058,7 +1058,7 @@
     "color": "阴",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/阴/048_抹书间敌_2.jpg",
+    "image": "/cards/阴/048_抹书间敌_2.webp",
     "series": "原画"
   },
   {
@@ -1067,7 +1067,7 @@
     "color": "阴",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/阴/049_谋财害命·张闿.jpg",
+    "image": "/cards/阴/049_谋财害命·张闿.webp",
     "series": "原画"
   },
   {
@@ -1076,7 +1076,7 @@
     "color": "阴",
     "cost": 3,
     "type": "装备",
-    "image": "/cards/阴/050_窃贼短刀.jpg",
+    "image": "/cards/阴/050_窃贼短刀.webp",
     "series": "原画"
   },
   {
@@ -1085,7 +1085,7 @@
     "color": "风",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/山/006_妙操音律·蔡邕.jpg",
+    "image": "/cards/山/006_妙操音律·蔡邕.webp",
     "series": "原画"
   },
   {
@@ -1094,7 +1094,7 @@
     "color": "风",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/山/007_妙手除疴·华佗_2.jpg",
+    "image": "/cards/山/007_妙手除疴·华佗_2.webp",
     "series": "原画"
   },
   {
@@ -1103,7 +1103,7 @@
     "color": "风",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/山/008_轻弩城卫.jpg",
+    "image": "/cards/山/008_轻弩城卫.webp",
     "series": "原画"
   },
   {
@@ -1112,7 +1112,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/009_权压朝野·张让.jpg",
+    "image": "/cards/山/009_权压朝野·张让.webp",
     "series": "原画"
   },
   {
@@ -1121,7 +1121,7 @@
     "color": "风",
     "cost": 4,
     "type": "装备",
-    "image": "/cards/山/010_士族宝弓.jpg",
+    "image": "/cards/山/010_士族宝弓.webp",
     "series": "原画"
   },
   {
@@ -1130,7 +1130,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/011_士族部曲.jpg",
+    "image": "/cards/山/011_士族部曲.webp",
     "series": "原画"
   },
   {
@@ -1139,7 +1139,7 @@
     "color": "风",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/山/012_顽身抗敌·曹安民.jpg",
+    "image": "/cards/山/012_顽身抗敌·曹安民.webp",
     "series": "原画"
   },
   {
@@ -1148,7 +1148,7 @@
     "color": "风",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/山/013_威烈将军·韩当.jpg",
+    "image": "/cards/山/013_威烈将军·韩当.webp",
     "series": "原画"
   },
   {
@@ -1157,7 +1157,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/014_献身社稷·王允.jpg",
+    "image": "/cards/山/014_献身社稷·王允.webp",
     "series": "原画"
   },
   {
@@ -1166,7 +1166,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/015_行军参军.jpg",
+    "image": "/cards/山/015_行军参军.webp",
     "series": "原画"
   },
   {
@@ -1175,7 +1175,7 @@
     "color": "风",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/山/016_研读.jpg",
+    "image": "/cards/山/016_研读.webp",
     "series": "原画"
   },
   {
@@ -1184,7 +1184,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/017_夜幕巡营队.jpg",
+    "image": "/cards/山/017_夜幕巡营队.webp",
     "series": "原画"
   },
   {
@@ -1193,7 +1193,7 @@
     "color": "风",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/山/018_一夫当关·典韦.jpg",
+    "image": "/cards/山/018_一夫当关·典韦.webp",
     "series": "原画"
   },
   {
@@ -1202,7 +1202,7 @@
     "color": "风",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/山/019_隐退.jpg",
+    "image": "/cards/山/019_隐退.webp",
     "series": "原画"
   },
   {
@@ -1211,7 +1211,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/020_拥嫡之资·尹夫人.jpg",
+    "image": "/cards/山/020_拥嫡之资·尹夫人.webp",
     "series": "原画"
   },
   {
@@ -1220,7 +1220,7 @@
     "color": "风",
     "cost": 7,
     "type": "阵略",
-    "image": "/cards/山/021_御驾亲征.jpg",
+    "image": "/cards/山/021_御驾亲征.webp",
     "series": "原画"
   },
   {
@@ -1229,7 +1229,7 @@
     "color": "风",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/山/022_仗义急援·伊籍.jpg",
+    "image": "/cards/山/022_仗义急援·伊籍.webp",
     "series": "原画"
   },
   {
@@ -1238,7 +1238,7 @@
     "color": "风",
     "cost": 7,
     "type": "阵略",
-    "image": "/cards/山/023_招降.jpg",
+    "image": "/cards/山/023_招降.webp",
     "series": "原画"
   },
   {
@@ -1247,7 +1247,7 @@
     "color": "风",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/山/024_镇守铁骨·郝昭.jpg",
+    "image": "/cards/山/024_镇守铁骨·郝昭.webp",
     "series": "原画"
   },
   {
@@ -1256,7 +1256,7 @@
     "color": "风",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/山/025_征辟.jpg",
+    "image": "/cards/山/025_征辟.webp",
     "series": "原画"
   },
   {
@@ -1265,7 +1265,7 @@
     "color": "风",
     "cost": null,
     "type": "兵法",
-    "image": "/cards/山/026_山兵法.jpg",
+    "image": "/cards/山/026_山兵法.webp",
     "series": "原画"
   },
   {
@@ -1274,7 +1274,7 @@
     "color": "风",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/山/027_臂甲.jpg",
+    "image": "/cards/山/027_臂甲.webp",
     "series": "原画"
   },
   {
@@ -1283,7 +1283,7 @@
     "color": "风",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/山/028_才女·蔡文姬_2.jpg",
+    "image": "/cards/山/028_才女·蔡文姬_2.webp",
     "series": "原画"
   },
   {
@@ -1292,7 +1292,7 @@
     "color": "风",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/山/029_城防军.jpg",
+    "image": "/cards/山/029_城防军.webp",
     "series": "原画"
   },
   {
@@ -1301,7 +1301,7 @@
     "color": "风",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/山/030_刀盾兵.jpg",
+    "image": "/cards/山/030_刀盾兵.webp",
     "series": "原画"
   },
   {
@@ -1310,7 +1310,7 @@
     "color": "风",
     "cost": 7,
     "type": "角色",
-    "image": "/cards/山/031_独眼修罗·夏侯惇.jpg",
+    "image": "/cards/山/031_独眼修罗·夏侯惇.webp",
     "series": "原画"
   },
   {
@@ -1319,7 +1319,7 @@
     "color": "风",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/山/032_峰岗哨兵.jpg",
+    "image": "/cards/山/032_峰岗哨兵.webp",
     "series": "原画"
   },
   {
@@ -1328,7 +1328,7 @@
     "color": "风",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/山/033_奉旨截军·车胄.jpg",
+    "image": "/cards/山/033_奉旨截军·车胄.webp",
     "series": "原画"
   },
   {
@@ -1337,7 +1337,7 @@
     "color": "风",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/山/034_格挡.jpg",
+    "image": "/cards/山/034_格挡.webp",
     "series": "原画"
   },
   {
@@ -1346,7 +1346,7 @@
     "color": "风",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/山/035_固若金汤·曹仁.jpg",
+    "image": "/cards/山/035_固若金汤·曹仁.webp",
     "series": "原画"
   },
   {
@@ -1355,7 +1355,7 @@
     "color": "风",
     "cost": 3,
     "type": "阵略",
-    "image": "/cards/山/036_寒流袭来.jpg",
+    "image": "/cards/山/036_寒流袭来.webp",
     "series": "原画"
   },
   {
@@ -1364,7 +1364,7 @@
     "color": "风",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/山/037_汉官印.jpg",
+    "image": "/cards/山/037_汉官印.webp",
     "series": "原画"
   },
   {
@@ -1373,7 +1373,7 @@
     "color": "风",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/山/038_虎痴·许褚.jpg",
+    "image": "/cards/山/038_虎痴·许褚.webp",
     "series": "原画"
   },
   {
@@ -1382,7 +1382,7 @@
     "color": "风",
     "cost": 1,
     "type": "装备",
-    "image": "/cards/山/039_护心镜.jpg",
+    "image": "/cards/山/039_护心镜.webp",
     "series": "原画"
   },
   {
@@ -1391,7 +1391,7 @@
     "color": "风",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/山/040_回马枪_2.jpg",
+    "image": "/cards/山/040_回马枪_2.webp",
     "series": "原画"
   },
   {
@@ -1400,7 +1400,7 @@
     "color": "风",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/山/041_奸雄·曹操.jpg",
+    "image": "/cards/山/041_奸雄·曹操.webp",
     "series": "原画"
   },
   {
@@ -1409,7 +1409,7 @@
     "color": "风",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/山/042_奸雄·曹操_2.jpg",
+    "image": "/cards/山/042_奸雄·曹操_2.webp",
     "series": "原画"
   },
   {
@@ -1418,7 +1418,7 @@
     "color": "风",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/山/043_江东铁壁·徐盛_2.jpg",
+    "image": "/cards/山/043_江东铁壁·徐盛_2.webp",
     "series": "原画"
   },
   {
@@ -1427,7 +1427,7 @@
     "color": "风",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/山/044_经年悍骑.jpg",
+    "image": "/cards/山/044_经年悍骑.webp",
     "series": "原画"
   },
   {
@@ -1436,7 +1436,7 @@
     "color": "风",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/山/045_绝世舞姬·貂蝉_2.jpg",
+    "image": "/cards/山/045_绝世舞姬·貂蝉_2.webp",
     "series": "原画"
   },
   {
@@ -1445,7 +1445,7 @@
     "color": "风",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/山/046_力引强弓.jpg",
+    "image": "/cards/山/046_力引强弓.webp",
     "series": "原画"
   },
   {
@@ -1454,7 +1454,7 @@
     "color": "风",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/山/047_马弓手.jpg",
+    "image": "/cards/山/047_马弓手.webp",
     "series": "原画"
   },
   {
@@ -1463,7 +1463,7 @@
     "color": "风",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/山/048_猛虎·孙坚.jpg",
+    "image": "/cards/山/048_猛虎·孙坚.webp",
     "series": "原画"
   },
   {
@@ -1472,7 +1472,7 @@
     "color": "风",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/山/049_猛虎·孙坚_2.jpg",
+    "image": "/cards/山/049_猛虎·孙坚_2.webp",
     "series": "原画"
   },
   {
@@ -1481,7 +1481,7 @@
     "color": "风",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/山/050_猛虎之牙·孙贲.jpg",
+    "image": "/cards/山/050_猛虎之牙·孙贲.webp",
     "series": "原画"
   },
   {
@@ -1490,7 +1490,7 @@
     "color": "火",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/火/006_南荒炽凰·祝融.jpg",
+    "image": "/cards/火/006_南荒炽凰·祝融.webp",
     "series": "原画"
   },
   {
@@ -1499,7 +1499,7 @@
     "color": "火",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/火/007_怒火中烧.jpg",
+    "image": "/cards/火/007_怒火中烧.webp",
     "series": "原画"
   },
   {
@@ -1508,7 +1508,7 @@
     "color": "火",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/火/008_霹雳破橹·刘晔.jpg",
+    "image": "/cards/火/008_霹雳破橹·刘晔.webp",
     "series": "原画"
   },
   {
@@ -1517,7 +1517,7 @@
     "color": "火",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/火/009_千虑·孙权.jpg",
+    "image": "/cards/火/009_千虑·孙权.webp",
     "series": "原画"
   },
   {
@@ -1526,7 +1526,7 @@
     "color": "火",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/火/010_千虑·孙权_2.jpg",
+    "image": "/cards/火/010_千虑·孙权_2.webp",
     "series": "原画"
   },
   {
@@ -1535,7 +1535,7 @@
     "color": "火",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/火/011_樵桑惊鸿·夏侯氏.jpg",
+    "image": "/cards/火/011_樵桑惊鸿·夏侯氏.webp",
     "series": "原画"
   },
   {
@@ -1544,7 +1544,7 @@
     "color": "火",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/火/012_窃光黠鼠·曹性.jpg",
+    "image": "/cards/火/012_窃光黠鼠·曹性.webp",
     "series": "原画"
   },
   {
@@ -1553,7 +1553,7 @@
     "color": "火",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/火/013_轻身为国·黄盖.jpg",
+    "image": "/cards/火/013_轻身为国·黄盖.webp",
     "series": "原画"
   },
   {
@@ -1562,7 +1562,7 @@
     "color": "火",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/火/014_热血突骑.jpg",
+    "image": "/cards/火/014_热血突骑.webp",
     "series": "原画"
   },
   {
@@ -1571,7 +1571,7 @@
     "color": "火",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/火/015_熔火.jpg",
+    "image": "/cards/火/015_熔火.webp",
     "series": "原画"
   },
   {
@@ -1580,7 +1580,7 @@
     "color": "火",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/火/016_势如猛虎.jpg",
+    "image": "/cards/火/016_势如猛虎.webp",
     "series": "原画"
   },
   {
@@ -1589,7 +1589,7 @@
     "color": "火",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/火/017_死战阻敌·凌统.jpg",
+    "image": "/cards/火/017_死战阻敌·凌统.webp",
     "series": "原画"
   },
   {
@@ -1598,7 +1598,7 @@
     "color": "火",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/火/018_踏焰嘶风·赤兔.jpg",
+    "image": "/cards/火/018_踏焰嘶风·赤兔.webp",
     "series": "原画"
   },
   {
@@ -1607,7 +1607,7 @@
     "color": "火",
     "cost": 7,
     "type": "角色",
-    "image": "/cards/火/019_万军取首·张飞.jpg",
+    "image": "/cards/火/019_万军取首·张飞.webp",
     "series": "原画"
   },
   {
@@ -1616,7 +1616,7 @@
     "color": "火",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/火/020_无冕之后·步练师.jpg",
+    "image": "/cards/火/020_无冕之后·步练师.webp",
     "series": "原画"
   },
   {
@@ -1625,7 +1625,7 @@
     "color": "火",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/火/021_小霸王·孙策_2.jpg",
+    "image": "/cards/火/021_小霸王·孙策_2.webp",
     "series": "原画"
   },
   {
@@ -1634,7 +1634,7 @@
     "color": "火",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/火/022_夜袭仇敌·张绣_2.jpg",
+    "image": "/cards/火/022_夜袭仇敌·张绣_2.webp",
     "series": "原画"
   },
   {
@@ -1643,7 +1643,7 @@
     "color": "火",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/火/023_直捣黄龙.jpg",
+    "image": "/cards/火/023_直捣黄龙.webp",
     "series": "原画"
   },
   {
@@ -1652,7 +1652,7 @@
     "color": "火",
     "cost": 3,
     "type": "装备",
-    "image": "/cards/火/024_铸铁锤.jpg",
+    "image": "/cards/火/024_铸铁锤.webp",
     "series": "原画"
   },
   {
@@ -1661,7 +1661,7 @@
     "color": "火",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/火/025_纵火兵.jpg",
+    "image": "/cards/火/025_纵火兵.webp",
     "series": "原画"
   },
   {
@@ -1670,7 +1670,7 @@
     "color": "火",
     "cost": null,
     "type": "兵法",
-    "image": "/cards/火/026_火兵法.jpg",
+    "image": "/cards/火/026_火兵法.webp",
     "series": "原画"
   },
   {
@@ -1679,7 +1679,7 @@
     "color": "火",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/火/027_霸江舟师.jpg",
+    "image": "/cards/火/027_霸江舟师.webp",
     "series": "原画"
   },
   {
@@ -1688,7 +1688,7 @@
     "color": "火",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/火/028_百战精锐.jpg",
+    "image": "/cards/火/028_百战精锐.webp",
     "series": "原画"
   },
   {
@@ -1697,7 +1697,7 @@
     "color": "火",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/火/029_兵行险招·法正_2.jpg",
+    "image": "/cards/火/029_兵行险招·法正_2.webp",
     "series": "原画"
   },
   {
@@ -1706,7 +1706,7 @@
     "color": "火",
     "cost": 2,
     "type": "装备",
-    "image": "/cards/火/030_长枪.jpg",
+    "image": "/cards/火/030_长枪.webp",
     "series": "原画"
   },
   {
@@ -1715,7 +1715,7 @@
     "color": "火",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/火/031_刺杀.jpg",
+    "image": "/cards/火/031_刺杀.webp",
     "series": "原画"
   },
   {
@@ -1724,7 +1724,7 @@
     "color": "火",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/火/032_丹书铁券.jpg",
+    "image": "/cards/火/032_丹书铁券.webp",
     "series": "原画"
   },
   {
@@ -1733,7 +1733,7 @@
     "color": "火",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/火/033_地公将军·张宝.jpg",
+    "image": "/cards/火/033_地公将军·张宝.webp",
     "series": "原画"
   },
   {
@@ -1742,7 +1742,7 @@
     "color": "火",
     "cost": 2,
     "type": "阵略",
-    "image": "/cards/火/034_二虎疾袭_2.jpg",
+    "image": "/cards/火/034_二虎疾袭_2.webp",
     "series": "原画"
   },
   {
@@ -1751,7 +1751,7 @@
     "color": "火",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/火/035_奋迅猛进·丁奉.jpg",
+    "image": "/cards/火/035_奋迅猛进·丁奉.webp",
     "series": "原画"
   },
   {
@@ -1760,7 +1760,7 @@
     "color": "火",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/火/036_烽燧镇岳·朱然.jpg",
+    "image": "/cards/火/036_烽燧镇岳·朱然.webp",
     "series": "原画"
   },
   {
@@ -1769,7 +1769,7 @@
     "color": "火",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/火/037_凤雏·庞统_2.jpg",
+    "image": "/cards/火/037_凤雏·庞统_2.webp",
     "series": "原画"
   },
   {
@@ -1778,7 +1778,7 @@
     "color": "火",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/火/038_弓兵残部.jpg",
+    "image": "/cards/火/038_弓兵残部.webp",
     "series": "原画"
   },
   {
@@ -1787,7 +1787,7 @@
     "color": "火",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/火/039_豪情乡勇.jpg",
+    "image": "/cards/火/039_豪情乡勇.webp",
     "series": "原画"
   },
   {
@@ -1796,7 +1796,7 @@
     "color": "火",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/火/040_黑山贼.jpg",
+    "image": "/cards/火/040_黑山贼.webp",
     "series": "原画"
   },
   {
@@ -1805,7 +1805,7 @@
     "color": "火",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/火/041_火计.jpg",
+    "image": "/cards/火/041_火计.webp",
     "series": "原画"
   },
   {
@@ -1814,7 +1814,7 @@
     "color": "火",
     "cost": 7,
     "type": "锦囊",
-    "image": "/cards/火/042_火烧连营.jpg",
+    "image": "/cards/火/042_火烧连营.webp",
     "series": "原画"
   },
   {
@@ -1823,7 +1823,7 @@
     "color": "火",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/火/043_激昂亲卫军.jpg",
+    "image": "/cards/火/043_激昂亲卫军.webp",
     "series": "原画"
   },
   {
@@ -1832,7 +1832,7 @@
     "color": "火",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/火/044_继勇·张星彩.jpg",
+    "image": "/cards/火/044_继勇·张星彩.webp",
     "series": "原画"
   },
   {
@@ -1841,7 +1841,7 @@
     "color": "火",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/火/045_继勇·张星彩_2.jpg",
+    "image": "/cards/火/045_继勇·张星彩_2.webp",
     "series": "原画"
   },
   {
@@ -1850,7 +1850,7 @@
     "color": "火",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/火/046_拒降死战.jpg",
+    "image": "/cards/火/046_拒降死战.webp",
     "series": "原画"
   },
   {
@@ -1859,7 +1859,7 @@
     "color": "火",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/火/047_狂傲不羁·魏延.jpg",
+    "image": "/cards/火/047_狂傲不羁·魏延.webp",
     "series": "原画"
   },
   {
@@ -1868,7 +1868,7 @@
     "color": "火",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/火/048_困兽犹斗.jpg",
+    "image": "/cards/火/048_困兽犹斗.webp",
     "series": "原画"
   },
   {
@@ -1877,7 +1877,7 @@
     "color": "火",
     "cost": 1,
     "type": "装备",
-    "image": "/cards/火/049_老兵的铁剑.jpg",
+    "image": "/cards/火/049_老兵的铁剑.webp",
     "series": "原画"
   },
   {
@@ -1886,7 +1886,7 @@
     "color": "火",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/火/050_克志刚毅·满宠.jpg",
+    "image": "/cards/火/050_克志刚毅·满宠.webp",
     "series": "原画"
   },
   {
@@ -1895,7 +1895,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/006_强弓精锐.jpg",
+    "image": "/cards/林/006_强弓精锐.webp",
     "series": "原画"
   },
   {
@@ -1904,7 +1904,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/007_轻骑护卫.jpg",
+    "image": "/cards/林/007_轻骑护卫.webp",
     "series": "原画"
   },
   {
@@ -1913,7 +1913,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/008_热诚相投·周仓.jpg",
+    "image": "/cards/林/008_热诚相投·周仓.webp",
     "series": "原画"
   },
   {
@@ -1922,7 +1922,7 @@
     "color": "林",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/林/009_山林斥候.jpg",
+    "image": "/cards/林/009_山林斥候.webp",
     "series": "原画"
   },
   {
@@ -1931,7 +1931,7 @@
     "color": "林",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/林/010_山越精卒.jpg",
+    "image": "/cards/林/010_山越精卒.webp",
     "series": "原画"
   },
   {
@@ -1940,7 +1940,7 @@
     "color": "林",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/林/011_士气高涨.jpg",
+    "image": "/cards/林/011_士气高涨.webp",
     "series": "原画"
   },
   {
@@ -1949,7 +1949,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/012_随将立功·马忠.jpg",
+    "image": "/cards/林/012_随将立功·马忠.webp",
     "series": "原画"
   },
   {
@@ -1958,7 +1958,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/013_讨董文.jpg",
+    "image": "/cards/林/013_讨董文.webp",
     "series": "原画"
   },
   {
@@ -1967,7 +1967,7 @@
     "color": "林",
     "cost": 3,
     "type": "装备",
-    "image": "/cards/林/014_铁胎弓.jpg",
+    "image": "/cards/林/014_铁胎弓.webp",
     "series": "原画"
   },
   {
@@ -1976,7 +1976,7 @@
     "color": "林",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/林/015_统武·刘备.jpg",
+    "image": "/cards/林/015_统武·刘备.webp",
     "series": "原画"
   },
   {
@@ -1985,7 +1985,7 @@
     "color": "林",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/林/016_统武·刘备_2.jpg",
+    "image": "/cards/林/016_统武·刘备_2.webp",
     "series": "原画"
   },
   {
@@ -1994,7 +1994,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/017_突袭死士.jpg",
+    "image": "/cards/林/017_突袭死士.webp",
     "series": "原画"
   },
   {
@@ -2003,7 +2003,7 @@
     "color": "林",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/林/018_万箭齐发.jpg",
+    "image": "/cards/林/018_万箭齐发.webp",
     "series": "原画"
   },
   {
@@ -2012,7 +2012,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/019_围剿.jpg",
+    "image": "/cards/林/019_围剿.webp",
     "series": "原画"
   },
   {
@@ -2021,7 +2021,7 @@
     "color": "林",
     "cost": 8,
     "type": "角色",
-    "image": "/cards/林/020_武圣·关羽_2.jpg",
+    "image": "/cards/林/020_武圣·关羽_2.webp",
     "series": "原画"
   },
   {
@@ -2030,7 +2030,7 @@
     "color": "林",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/林/021_协战游骑兵.jpg",
+    "image": "/cards/林/021_协战游骑兵.webp",
     "series": "原画"
   },
   {
@@ -2039,7 +2039,7 @@
     "color": "林",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/林/022_引兵入京·何进.jpg",
+    "image": "/cards/林/022_引兵入京·何进.webp",
     "series": "原画"
   },
   {
@@ -2048,7 +2048,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/023_预警巡城兵.jpg",
+    "image": "/cards/林/023_预警巡城兵.webp",
     "series": "原画"
   },
   {
@@ -2057,7 +2057,7 @@
     "color": "林",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/林/024_振胆奋兵·太史慈.jpg",
+    "image": "/cards/林/024_振胆奋兵·太史慈.webp",
     "series": "原画"
   },
   {
@@ -2066,7 +2066,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/025_振刀龙吟·关平.jpg",
+    "image": "/cards/林/025_振刀龙吟·关平.webp",
     "series": "原画"
   },
   {
@@ -2075,7 +2075,7 @@
     "color": "林",
     "cost": null,
     "type": "兵法",
-    "image": "/cards/林/026_林兵法.jpg",
+    "image": "/cards/林/026_林兵法.webp",
     "series": "原画"
   },
   {
@@ -2084,7 +2084,7 @@
     "color": "林",
     "cost": 5,
     "type": "阵略",
-    "image": "/cards/林/027_百步穿杨.jpg",
+    "image": "/cards/林/027_百步穿杨.webp",
     "series": "原画"
   },
   {
@@ -2093,7 +2093,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/028_杯酒弄权·何太后_2.jpg",
+    "image": "/cards/林/028_杯酒弄权·何太后_2.webp",
     "series": "原画"
   },
   {
@@ -2102,7 +2102,7 @@
     "color": "林",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/林/029_不惜躯命·周泰.jpg",
+    "image": "/cards/林/029_不惜躯命·周泰.webp",
     "series": "原画"
   },
   {
@@ -2111,7 +2111,7 @@
     "color": "林",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/林/030_诚恳资助·糜竺.jpg",
+    "image": "/cards/林/030_诚恳资助·糜竺.webp",
     "series": "原画"
   },
   {
@@ -2120,7 +2120,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/031_持重守成·张昭.jpg",
+    "image": "/cards/林/031_持重守成·张昭.webp",
     "series": "原画"
   },
   {
@@ -2129,7 +2129,7 @@
     "color": "林",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/林/032_醇醪虎臣·程普.jpg",
+    "image": "/cards/林/032_醇醪虎臣·程普.webp",
     "series": "原画"
   },
   {
@@ -2138,7 +2138,7 @@
     "color": "林",
     "cost": 5,
     "type": "阵略",
-    "image": "/cards/林/033_此消彼长.jpg",
+    "image": "/cards/林/033_此消彼长.webp",
     "series": "原画"
   },
   {
@@ -2147,7 +2147,7 @@
     "color": "林",
     "cost": 2,
     "type": "装备",
-    "image": "/cards/林/034_锋利长剑.jpg",
+    "image": "/cards/林/034_锋利长剑.webp",
     "series": "原画"
   },
   {
@@ -2156,7 +2156,7 @@
     "color": "林",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/林/035_伏骑团.jpg",
+    "image": "/cards/林/035_伏骑团.webp",
     "series": "原画"
   },
   {
@@ -2165,7 +2165,7 @@
     "color": "林",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/林/036_固本培元.jpg",
+    "image": "/cards/林/036_固本培元.webp",
     "series": "原画"
   },
   {
@@ -2174,7 +2174,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/037_将门虎女·关银屏_2.jpg",
+    "image": "/cards/林/037_将门虎女·关银屏_2.webp",
     "series": "原画"
   },
   {
@@ -2183,7 +2183,7 @@
     "color": "林",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/林/038_军屯富国·韩浩.jpg",
+    "image": "/cards/林/038_军屯富国·韩浩.webp",
     "series": "原画"
   },
   {
@@ -2192,7 +2192,7 @@
     "color": "林",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/林/039_冷箭.jpg",
+    "image": "/cards/林/039_冷箭.webp",
     "series": "原画"
   },
   {
@@ -2201,7 +2201,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/040_历战孤嗣·刘封.jpg",
+    "image": "/cards/林/040_历战孤嗣·刘封.webp",
     "series": "原画"
   },
   {
@@ -2210,7 +2210,7 @@
     "color": "林",
     "cost": 1,
     "type": "装备",
-    "image": "/cards/林/041_利盾.jpg",
+    "image": "/cards/林/041_利盾.webp",
     "series": "原画"
   },
   {
@@ -2219,7 +2219,7 @@
     "color": "林",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/林/042_联合诛宦·吴匡.jpg",
+    "image": "/cards/林/042_联合诛宦·吴匡.webp",
     "series": "原画"
   },
   {
@@ -2228,7 +2228,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/043_练兵.jpg",
+    "image": "/cards/林/043_练兵.webp",
     "series": "原画"
   },
   {
@@ -2237,7 +2237,7 @@
     "color": "林",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/林/044_列阵兵团.jpg",
+    "image": "/cards/林/044_列阵兵团.webp",
     "series": "原画"
   },
   {
@@ -2246,7 +2246,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/045_临危护主·曹洪.jpg",
+    "image": "/cards/林/045_临危护主·曹洪.webp",
     "series": "原画"
   },
   {
@@ -2255,7 +2255,7 @@
     "color": "林",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/林/046_马失前蹄_2.jpg",
+    "image": "/cards/林/046_马失前蹄_2.webp",
     "series": "原画"
   },
   {
@@ -2264,7 +2264,7 @@
     "color": "林",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/林/047_盟基·鲁肃.jpg",
+    "image": "/cards/林/047_盟基·鲁肃.webp",
     "series": "原画"
   },
   {
@@ -2273,7 +2273,7 @@
     "color": "林",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/林/048_盟基·鲁肃_2.jpg",
+    "image": "/cards/林/048_盟基·鲁肃_2.webp",
     "series": "原画"
   },
   {
@@ -2282,7 +2282,7 @@
     "color": "林",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/林/049_梦玉人引·甄姬_2.jpg",
+    "image": "/cards/林/049_梦玉人引·甄姬_2.webp",
     "series": "原画"
   },
   {
@@ -2291,7 +2291,7 @@
     "color": "林",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/林/050_沛王太妃·杜夫人.jpg",
+    "image": "/cards/林/050_沛王太妃·杜夫人.webp",
     "series": "原画"
   },
   {
@@ -2300,7 +2300,7 @@
     "color": "山",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/风/006_铁骑破阵兵.jpg",
+    "image": "/cards/风/006_铁骑破阵兵.webp",
     "series": "原画"
   },
   {
@@ -2309,7 +2309,7 @@
     "color": "山",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/风/007_突围求援.jpg",
+    "image": "/cards/风/007_突围求援.webp",
     "series": "原画"
   },
   {
@@ -2318,7 +2318,7 @@
     "color": "山",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/风/008_乌桓勇士.jpg",
+    "image": "/cards/风/008_乌桓勇士.webp",
     "series": "原画"
   },
   {
@@ -2327,7 +2327,7 @@
     "color": "山",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/风/009_无影部队.jpg",
+    "image": "/cards/风/009_无影部队.webp",
     "series": "原画"
   },
   {
@@ -2336,7 +2336,7 @@
     "color": "山",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/风/010_无中生有.jpg",
+    "image": "/cards/风/010_无中生有.webp",
     "series": "原画"
   },
   {
@@ -2345,7 +2345,7 @@
     "color": "山",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/风/011_先登·乐进_2.jpg",
+    "image": "/cards/风/011_先登·乐进_2.webp",
     "series": "原画"
   },
   {
@@ -2354,7 +2354,7 @@
     "color": "山",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/风/012_陷阵·高顺.jpg",
+    "image": "/cards/风/012_陷阵·高顺.webp",
     "series": "原画"
   },
   {
@@ -2363,7 +2363,7 @@
     "color": "山",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/风/013_献策.jpg",
+    "image": "/cards/风/013_献策.webp",
     "series": "原画"
   },
   {
@@ -2372,7 +2372,7 @@
     "color": "山",
     "cost": 4,
     "type": "锦囊",
-    "image": "/cards/风/014_旋风.jpg",
+    "image": "/cards/风/014_旋风.webp",
     "series": "原画"
   },
   {
@@ -2381,7 +2381,7 @@
     "color": "山",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/风/015_巡边散卒.jpg",
+    "image": "/cards/风/015_巡边散卒.webp",
     "series": "原画"
   },
   {
@@ -2390,7 +2390,7 @@
     "color": "山",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/风/016_迅戟·吕玲绮.jpg",
+    "image": "/cards/风/016_迅戟·吕玲绮.webp",
     "series": "原画"
   },
   {
@@ -2399,7 +2399,7 @@
     "color": "山",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/风/017_迅戟·吕玲绮_2.jpg",
+    "image": "/cards/风/017_迅戟·吕玲绮_2.webp",
     "series": "原画"
   },
   {
@@ -2408,7 +2408,7 @@
     "color": "山",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/风/018_妖智·诸葛亮.jpg",
+    "image": "/cards/风/018_妖智·诸葛亮.webp",
     "series": "原画"
   },
   {
@@ -2417,7 +2417,7 @@
     "color": "山",
     "cost": null,
     "type": "统帅",
-    "image": "/cards/风/019_妖智·诸葛亮_2.jpg",
+    "image": "/cards/风/019_妖智·诸葛亮_2.webp",
     "series": "原画"
   },
   {
@@ -2426,7 +2426,7 @@
     "color": "山",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/风/020_疑兵之计.jpg",
+    "image": "/cards/风/020_疑兵之计.webp",
     "series": "原画"
   },
   {
@@ -2435,7 +2435,7 @@
     "color": "山",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/风/021_勇名遍闻·臧霸.jpg",
+    "image": "/cards/风/021_勇名遍闻·臧霸.webp",
     "series": "原画"
   },
   {
@@ -2444,7 +2444,7 @@
     "color": "山",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/风/022_鱼死网破.jpg",
+    "image": "/cards/风/022_鱼死网破.webp",
     "series": "原画"
   },
   {
@@ -2453,7 +2453,7 @@
     "color": "山",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/风/023_诈死归蜀·廖化.jpg",
+    "image": "/cards/风/023_诈死归蜀·廖化.webp",
     "series": "原画"
   },
   {
@@ -2462,7 +2462,7 @@
     "color": "山",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/风/024_战马.jpg",
+    "image": "/cards/风/024_战马.webp",
     "series": "原画"
   },
   {
@@ -2471,7 +2471,7 @@
     "color": "山",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/风/025_召回.jpg",
+    "image": "/cards/风/025_召回.webp",
     "series": "原画"
   },
   {
@@ -2480,7 +2480,7 @@
     "color": "山",
     "cost": null,
     "type": "兵法",
-    "image": "/cards/风/026_风兵法.jpg",
+    "image": "/cards/风/026_风兵法.webp",
     "series": "原画"
   },
   {
@@ -2489,7 +2489,7 @@
     "color": "山",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/风/027_白眉·马良.jpg",
+    "image": "/cards/风/027_白眉·马良.webp",
     "series": "原画"
   },
   {
@@ -2498,7 +2498,7 @@
     "color": "山",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/风/028_登锋·张辽_2.jpg",
+    "image": "/cards/风/028_登锋·张辽_2.webp",
     "series": "原画"
   },
   {
@@ -2507,7 +2507,7 @@
     "color": "山",
     "cost": 8,
     "type": "角色",
-    "image": "/cards/风/029_飞将·吕布_2.jpg",
+    "image": "/cards/风/029_飞将·吕布_2.webp",
     "series": "原画"
   },
   {
@@ -2516,7 +2516,7 @@
     "color": "山",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/风/030_故技重施.jpg",
+    "image": "/cards/风/030_故技重施.webp",
     "series": "原画"
   },
   {
@@ -2525,7 +2525,7 @@
     "color": "山",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/风/031_归隐的杰女·黄月英_2.jpg",
+    "image": "/cards/风/031_归隐的杰女·黄月英_2.webp",
     "series": "原画"
   },
   {
@@ -2534,7 +2534,7 @@
     "color": "山",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/风/032_归寨整军·裴元绍.jpg",
+    "image": "/cards/风/032_归寨整军·裴元绍.webp",
     "series": "原画"
   },
   {
@@ -2543,7 +2543,7 @@
     "color": "山",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/风/033_黄须儿·曹彰.jpg",
+    "image": "/cards/风/033_黄须儿·曹彰.webp",
     "series": "原画"
   },
   {
@@ -2552,7 +2552,7 @@
     "color": "山",
     "cost": 2,
     "type": "装备",
-    "image": "/cards/风/034_回旋镖_2.jpg",
+    "image": "/cards/风/034_回旋镖_2.webp",
     "series": "原画"
   },
   {
@@ -2561,7 +2561,7 @@
     "color": "山",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/风/035_荆襄名士·黄承彦.jpg",
+    "image": "/cards/风/035_荆襄名士·黄承彦.webp",
     "series": "原画"
   },
   {
@@ -2570,7 +2570,7 @@
     "color": "山",
     "cost": 3,
     "type": "锦囊",
-    "image": "/cards/风/036_精锐突现.jpg",
+    "image": "/cards/风/036_精锐突现.webp",
     "series": "原画"
   },
   {
@@ -2579,7 +2579,7 @@
     "color": "山",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/风/037_历战精兵.jpg",
+    "image": "/cards/风/037_历战精兵.webp",
     "series": "原画"
   },
   {
@@ -2588,7 +2588,7 @@
     "color": "山",
     "cost": 6,
     "type": "角色",
-    "image": "/cards/风/038_妙计百出·荀攸.jpg",
+    "image": "/cards/风/038_妙计百出·荀攸.webp",
     "series": "原画"
   },
   {
@@ -2597,7 +2597,7 @@
     "color": "山",
     "cost": 5,
     "type": "锦囊",
-    "image": "/cards/风/039_鸣金收兵.jpg",
+    "image": "/cards/风/039_鸣金收兵.webp",
     "series": "原画"
   },
   {
@@ -2606,7 +2606,7 @@
     "color": "山",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/风/040_年迈的参谋.jpg",
+    "image": "/cards/风/040_年迈的参谋.webp",
     "series": "原画"
   },
   {
@@ -2615,7 +2615,7 @@
     "color": "山",
     "cost": 5,
     "type": "角色",
-    "image": "/cards/风/041_千里奔袭·夏侯渊.jpg",
+    "image": "/cards/风/041_千里奔袭·夏侯渊.webp",
     "series": "原画"
   },
   {
@@ -2624,7 +2624,7 @@
     "color": "山",
     "cost": 1,
     "type": "锦囊",
-    "image": "/cards/风/042_且战且退.jpg",
+    "image": "/cards/风/042_且战且退.webp",
     "series": "原画"
   },
   {
@@ -2633,7 +2633,7 @@
     "color": "山",
     "cost": 3,
     "type": "角色",
-    "image": "/cards/风/043_太平起义军.jpg",
+    "image": "/cards/风/043_太平起义军.webp",
     "series": "原画"
   },
   {
@@ -2642,7 +2642,7 @@
     "color": "山",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/风/044_劝酒.jpg",
+    "image": "/cards/风/044_劝酒.webp",
     "series": "原画"
   },
   {
@@ -2651,7 +2651,7 @@
     "color": "山",
     "cost": 4,
     "type": "角色",
-    "image": "/cards/风/045_人公将军·张梁.jpg",
+    "image": "/cards/风/045_人公将军·张梁.webp",
     "series": "原画"
   },
   {
@@ -2660,7 +2660,7 @@
     "color": "山",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/风/046_锐不可当.jpg",
+    "image": "/cards/风/046_锐不可当.webp",
     "series": "原画"
   },
   {
@@ -2669,7 +2669,7 @@
     "color": "山",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/风/047_舌灿莲花·简雍.jpg",
+    "image": "/cards/风/047_舌灿莲花·简雍.webp",
     "series": "原画"
   },
   {
@@ -2678,7 +2678,7 @@
     "color": "山",
     "cost": 2,
     "type": "锦囊",
-    "image": "/cards/风/048_神速疾袭.jpg",
+    "image": "/cards/风/048_神速疾袭.webp",
     "series": "原画"
   },
   {
@@ -2687,7 +2687,7 @@
     "color": "山",
     "cost": 2,
     "type": "角色",
-    "image": "/cards/风/049_太平道鼓吏.jpg",
+    "image": "/cards/风/049_太平道鼓吏.webp",
     "series": "原画"
   },
   {
@@ -2696,7 +2696,7 @@
     "color": "山",
     "cost": 1,
     "type": "角色",
-    "image": "/cards/风/050_太平道志士.jpg",
+    "image": "/cards/风/050_太平道志士.webp",
     "series": "原画"
   }
 ]

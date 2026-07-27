@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { access, readFile } from "node:fs/promises";
 import test from "node:test";
 
 const cards = JSON.parse(
@@ -39,5 +39,13 @@ test("reported cost regressions stay corrected", () => {
       matchingCards.every((card) => card.cost === 2),
       `${name} should be 2 cost`,
     );
+  }
+});
+
+test("all card images use the cleaned WebP library", async () => {
+  assert.equal(cards.length, 300);
+  for (const card of cards) {
+    assert.match(card.image, /^\/cards\/.+\.webp$/);
+    await access(new URL(`../public${card.image}`, import.meta.url));
   }
 });
