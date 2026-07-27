@@ -502,11 +502,29 @@ input:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 12px;
   margin-bottom: 16px;
 }
 
 .deck-panel-header h2 {
   font-size: 22px;
+}
+
+.deck-panel-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.save-deck-button {
+  min-width: 86px;
+  border-color: #4e78b6;
+  background: #254d82;
+  color: #ffffff;
+}
+
+.save-deck-button:hover:not(:disabled) {
+  border-color: #6c9ade;
+  background: #315f9e;
 }
 
 .meter-grid {
@@ -709,6 +727,89 @@ input:focus-visible {
   background: #080d14;
 }
 
+.deck-image-modal {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  width: min(940px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow: hidden;
+  border: 1px solid #475b76;
+  background: #121d2b;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.48);
+}
+
+.deck-image-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  padding: 14px 64px 14px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.deck-image-modal-header p,
+.deck-image-modal-header h2 {
+  margin: 0;
+}
+
+.deck-image-modal-header p {
+  margin-bottom: 4px;
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.deck-image-modal-header h2 {
+  font-size: 21px;
+}
+
+.deck-image-preview {
+  min-height: 0;
+  padding: 16px;
+  overflow: auto;
+  background: #080d14;
+}
+
+.deck-image-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #2d3d54;
+}
+
+.deck-image-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 66px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line);
+}
+
+.deck-image-actions span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.download-button {
+  display: inline-grid;
+  min-width: 116px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid #5a88ca;
+  background: #315d9e;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.download-button:hover {
+  background: #3c6fb8;
+}
+
 .modal-info {
   display: flex;
   flex-direction: column;
@@ -895,5 +996,22 @@ input:focus-visible {
 
   .modal-info h2 {
     font-size: 20px;
+  }
+
+  .deck-panel-header {
+    align-items: flex-start;
+  }
+
+  .deck-panel-actions {
+    flex-direction: column;
+  }
+
+  .deck-image-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .download-button {
+    width: 100%;
   }
 }

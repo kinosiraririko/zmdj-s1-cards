@@ -159,6 +159,170 @@ function DeckMeter({
   );
 }
 
+type DeckCardItem = {
+  card: Card;
+  count: number;
+};
+
+function loadCardImage(source: string) {
+  return new Promise<HTMLImageElement>((resolve, reject) => {
+    const image = new Image();
+    image.onload = () => resolve(image);
+    image.onerror = () => reject(new Error(`无法载入卡图：${source}`));
+    image.src = source;
+  });
+}
+
+function fitCanvasText(
+  context: CanvasRenderingContext2D,
+  text: string,
+  maxWidth: number,
+) {
+  if (context.measureText(text).width <= maxWidth) return text;
+  let fitted = text;
+  while (fitted.length > 1 && context.measureText(`${fitted}…`).width > maxWidth) {
+    fitted = fitted.slice(0, -1);
+  }
+  return `${fitted}…`;
+}
+
+async function createDeckThumbnail(
+  deckCards: DeckCardItem[],
+  totals: { commander: number; tactics: number; main: number },
+) {
+  const sections = [
+    {
+      title: "统帅",
+      summary: `${totals.commander}/1`,
+      items: deckCards.filter(({ card }) => bucketFor(card) === "commander"),
+    },
+    {
+      title: "兵法",
+      summary: `${totals.tactics}/12`,
+      items: deckCards.filter(({ card }) => bucketFor(card) === "tactics"),
+    },
+    {
+      title: "主卡组",
+      summary: `${totals.main}/40`,
+      items: deckCards.filter(({ card }) => bucketFor(card) === "main"),
+    },
+  ].filter((section) => section.items.length > 0);
+
+  const width = 1200;
+  const columns = 6;
+  const padding = 54;
+  const cardWidth = 160;
+  const cardHeight = 224;
+  const columnGap = 24;
+  const rowHeight = 272;
+  const sectionHeaderHeight = 52;
+  const sectionGap = 28;
+  const headerHeight = 160;
+  const footerHeight = 54;
+  const height =
+    headerHeight +
+    sections.reduce(
+      (sum, section) =>
+        sum +
+        sectionHeaderHeight +
+        Math.ceil(section.items.length / columns) * rowHeight +
+        sectionGap,
+      0,
+    ) +
+    footerHeight;
+
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("当前浏览器无法生成卡组图片");
+
+  context.fillStyle = "#0d1420";
+  context.fillRect(0, 0, width, height);
+  context.fillStyle = "#131d2b";
+  context.fillRect(0, 0, width, headerHeight - 18);
+  context.fillStyle = "#d7b56d";
+  context.fillRect(padding, 42, 8, 70);
+
+  context.fillStyle = "#d7b56d";
+  context.font = '700 22px "Microsoft YaHei UI", sans-serif';
+  context.fillText("正面对决 S1", padding + 28, 64);
+  context.fillStyle = "#f3f6fb";
+  context.font = '700 42px "Microsoft YaHei UI", sans-serif';
+  context.fillText("我的卡组", padding + 28, 110);
+  context.fillStyle = "#93a4bb";
+  context.font = '600 20px "Microsoft YaHei UI", sans-serif';
+  context.textAlign = "right";
+  context.fillText(
+    `统帅 ${totals.commander}/1   兵法 ${totals.tactics}/12   主卡组 ${totals.main}/40`,
+    width - padding,
+    92,
+  );
+  context.textAlign = "left";
+
+  let y = headerHeight;
+  for (const section of sections) {
+    context.fillStyle = "#1a2739";
+    context.fillRect(padding, y, width - padding * 2, 38);
+    context.fillStyle = "#f3f6fb";
+    context.font = '700 22px "Microsoft YaHei UI", sans-serif';
+    context.fillText(section.title, padding + 15, y + 27);
+    context.fillStyle = "#91a2b8";
+    context.font = '600 18px "Microsoft YaHei UI", sans-serif';
+    context.textAlign = "right";
+    context.fillText(section.summary, width - padding - 15, y + 26);
+    context.textAlign = "left";
+    y += sectionHeaderHeight;
+
+    const images = await Promise.all(
+      section.items.map(({ card }) => loadCardImage(card.image)),
+    );
+
+    section.items.forEach(({ card, count }, index) => {
+      const column = index % columns;
+      const row = Math.floor(index / columns);
+      const x = padding + column * (cardWidth + columnGap);
+      const cardY = y + row * rowHeight;
+
+      context.fillStyle = "#1b2737";
+      context.fillRect(x - 4, cardY - 4, cardWidth + 8, cardHeight + 50);
+      context.drawImage(images[index], x, cardY, cardWidth, cardHeight);
+
+      context.fillStyle = "#315d9e";
+      context.fillRect(x + cardWidth - 52, cardY + 8, 44, 34);
+      context.fillStyle = "#ffffff";
+      context.font = '800 20px "Microsoft YaHei UI", sans-serif';
+      context.textAlign = "center";
+      context.fillText(`×${count}`, x + cardWidth - 30, cardY + 32);
+
+      context.fillStyle = "#f2f5fa";
+      context.font = '700 16px "Microsoft YaHei UI", sans-serif';
+      context.textAlign = "left";
+      context.fillText(
+        fitCanvasText(context, card.name, cardWidth - 8),
+        x,
+        cardY + cardHeight + 24,
+      );
+      context.fillStyle = "#8799b0";
+      context.font = '600 13px "Microsoft YaHei UI", sans-serif';
+      context.fillText(
+        `${card.color} · ${card.type}${card.cost === null ? "" : ` · ${card.cost}费`}`,
+        x,
+        cardY + cardHeight + 43,
+      );
+    });
+
+    y += Math.ceil(section.items.length / columns) * rowHeight + sectionGap;
+  }
+
+  context.fillStyle = "#71839a";
+  context.font = '500 15px "Microsoft YaHei UI", sans-serif';
+  context.textAlign = "center";
+  context.fillText("正面对决 S1 卡查与组牌工具", width / 2, height - 24);
+
+  return canvas.toDataURL("image/png");
+}
+
 export function CardApp() {
   const [mode, setMode] = useState<AppMode>("cards");
   const [filters, setFilters] = useState<Filters>(emptyFilters);
@@ -166,6 +330,8 @@ export function CardApp() {
   const [deckLoaded, setDeckLoaded] = useState(false);
   const [selected, setSelected] = useState<Card | null>(null);
   const [notice, setNotice] = useState("");
+  const [deckImage, setDeckImage] = useState("");
+  const [isGeneratingDeckImage, setIsGeneratingDeckImage] = useState(false);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -254,6 +420,18 @@ export function CardApp() {
       else next[card.id] -= 1;
       return next;
     });
+  };
+
+  const saveDeckImage = async () => {
+    if (deckCards.length === 0 || isGeneratingDeckImage) return;
+    setIsGeneratingDeckImage(true);
+    try {
+      setDeckImage(await createDeckThumbnail(deckCards, totals));
+    } catch {
+      notify("卡组图片生成失败，请稍后重试");
+    } finally {
+      setIsGeneratingDeckImage(false);
+    }
   };
 
   const ready =
@@ -349,15 +527,24 @@ export function CardApp() {
                 <p>自动保存于本机</p>
                 <h2>我的卡组</h2>
               </div>
-              <button
-                className="ghost-button danger"
-                onClick={() => {
-                  if (window.confirm("确定清空当前卡组吗？")) setDeck({});
-                }}
-                disabled={deckCards.length === 0}
-              >
-                清空
-              </button>
+              <div className="deck-panel-actions">
+                <button
+                  className="ghost-button save-deck-button"
+                  onClick={saveDeckImage}
+                  disabled={deckCards.length === 0 || isGeneratingDeckImage}
+                >
+                  {isGeneratingDeckImage ? "生成中..." : "保存卡组"}
+                </button>
+                <button
+                  className="ghost-button danger"
+                  onClick={() => {
+                    if (window.confirm("确定清空当前卡组吗？")) setDeck({});
+                  }}
+                  disabled={deckCards.length === 0}
+                >
+                  清空
+                </button>
+              </div>
             </div>
 
             <div className="meter-grid">
@@ -435,6 +622,41 @@ export function CardApp() {
               <button className="primary-button" onClick={() => addCard(selected)}>
                 + 加入当前卡组
               </button>
+            </div>
+          </section>
+        </div>
+      )}
+
+      {deckImage && (
+        <div className="modal-backdrop" role="presentation" onClick={() => setDeckImage("")}>
+          <section
+            className="deck-image-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-label="卡组缩略图"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <div className="deck-image-modal-header">
+              <div>
+                <p>卡组已生成</p>
+                <h2>卡组缩略图</h2>
+              </div>
+              <button
+                className="modal-close"
+                onClick={() => setDeckImage("")}
+                aria-label="关闭卡组缩略图"
+              >
+                ×
+              </button>
+            </div>
+            <div className="deck-image-preview">
+              <img src={deckImage} alt="当前卡组缩略图" />
+            </div>
+            <div className="deck-image-actions">
+              <span>图片中已标注每种单卡的投入数量</span>
+              <a className="download-button" href={deckImage} download="正面对决S1-我的卡组.png">
+                下载 PNG
+              </a>
             </div>
           </section>
         </div>
