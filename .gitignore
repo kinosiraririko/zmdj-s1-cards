@@ -37,8 +37,10 @@ yarn-error.log*
 # typescript
 next-env.d.ts
 /dist/
+/dist-tencent/
 /.wrangler/
 /outputs/
 /work/
 dev-server.out.log
 dev-server.err.log
+html-preview.log

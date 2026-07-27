@@ -1,0 +1,23 @@
+正面对决 S1 卡查/组牌工具 - HTML 静态版
+
+技术形式：
+- 纯静态 HTML、CSS、JavaScript 和 JPG 图片
+- 无数据库、无登录、无后端接口
+- 服务器不需要安装 Node.js
+
+部署方法：
+1. 解压压缩包。
+2. 将压缩包内的全部文件上传到网站根目录。
+3. 确认 index.html 位于网站根目录。
+4. 将默认首页设置为 index.html。
+
+可用平台：
+- 腾讯云 CloudBase 静态网站托管
+- 腾讯云 COS 静态网站
+- Nginx / Apache
+- GitHub Pages、Cloudflare Pages 等任意静态托管
+
+注意：
+- 必须连同 cards 和 assets 文件夹一起上传。
+- 不要只上传 index.html。
+- 不要在网站根目录外再套一层 dist-tencent 文件夹。
