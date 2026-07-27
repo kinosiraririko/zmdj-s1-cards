@@ -30,6 +30,9 @@ const colors = ["全部", "风", "林", "火", "山", "雷", "阴"];
 const types = ["全部", "角色", "锦囊", "装备", "阵略", "统帅", "兵法"];
 const costs = ["全部", "1", "2", "3", "4", "5", "6", "7", "8", "无费"];
 const publicBaseUrl = import.meta.env.BASE_URL;
+const defaultDeckName = "我的卡组";
+const maxDeckNameLength = 12;
+const deckNameStorageKey = "zmdj-s1-deck-name";
 
 const colorClass: Record<string, string> = {
   风: "wind",
@@ -49,6 +52,23 @@ const emptyFilters: Filters = {
 
 function cardImageUrl(source: string) {
   return `${publicBaseUrl}${source.replace(/^\/+/, "")}`;
+}
+
+function limitDeckName(value: string) {
+  return Array.from(value.replace(/[\r\n\t]/g, " "))
+    .slice(0, maxDeckNameLength)
+    .join("");
+}
+
+function resolvedDeckName(value: string) {
+  return value.trim() || defaultDeckName;
+}
+
+function deckDownloadName(value: string) {
+  const safeName = resolvedDeckName(value)
+    .replace(/[<>:"/\\|?*\u0000-\u001f]/g, "_")
+    .trim();
+  return `正面对决S1-${safeName || defaultDeckName}.png`;
 }
 
 function bucketFor(card: Card) {
@@ -194,6 +214,7 @@ function fitCanvasText(
 async function createDeckThumbnail(
   deckCards: DeckCardItem[],
   totals: { commander: number; tactics: number; main: number },
+  deckName: string,
 ) {
   const sections = [
     {
@@ -254,7 +275,11 @@ async function createDeckThumbnail(
   context.fillText("正面对决 S1", padding + 28, 64);
   context.fillStyle = "#f3f6fb";
   context.font = '700 42px "Microsoft YaHei UI", sans-serif';
-  context.fillText("我的卡组", padding + 28, 110);
+  context.fillText(
+    fitCanvasText(context, resolvedDeckName(deckName), 520),
+    padding + 28,
+    110,
+  );
   context.fillStyle = "#93a4bb";
   context.font = '600 20px "Microsoft YaHei UI", sans-serif';
   context.textAlign = "right";
@@ -332,6 +357,7 @@ export function CardApp() {
   const [mode, setMode] = useState<AppMode>("cards");
   const [filters, setFilters] = useState<Filters>(emptyFilters);
   const [deck, setDeck] = useState<Record<string, number>>({});
+  const [deckName, setDeckName] = useState(defaultDeckName);
   const [deckLoaded, setDeckLoaded] = useState(false);
   const [selected, setSelected] = useState<Card | null>(null);
   const [notice, setNotice] = useState("");
@@ -343,8 +369,11 @@ export function CardApp() {
       try {
         const saved = window.localStorage.getItem("zmdj-s1-deck");
         if (saved) setDeck(JSON.parse(saved));
+        const savedName = window.localStorage.getItem(deckNameStorageKey);
+        if (savedName) setDeckName(limitDeckName(savedName));
       } catch {
         setDeck({});
+        setDeckName(defaultDeckName);
       }
       setDeckLoaded(true);
     }, 0);
@@ -355,6 +384,11 @@ export function CardApp() {
     if (!deckLoaded) return;
     window.localStorage.setItem("zmdj-s1-deck", JSON.stringify(deck));
   }, [deck, deckLoaded]);
+
+  useEffect(() => {
+    if (!deckLoaded) return;
+    window.localStorage.setItem(deckNameStorageKey, resolvedDeckName(deckName));
+  }, [deckName, deckLoaded]);
 
   const notify = (message: string) => {
     setNotice(message);
@@ -431,7 +465,9 @@ export function CardApp() {
     if (deckCards.length === 0 || isGeneratingDeckImage) return;
     setIsGeneratingDeckImage(true);
     try {
-      setDeckImage(await createDeckThumbnail(deckCards, totals));
+      const savedName = resolvedDeckName(deckName);
+      setDeckName(savedName);
+      setDeckImage(await createDeckThumbnail(deckCards, totals, savedName));
     } catch {
       notify("卡组图片生成失败，请稍后重试");
     } finally {
@@ -528,9 +564,17 @@ export function CardApp() {
 
           <aside className="deck-panel">
             <div className="deck-panel-header">
-              <div>
+              <div className="deck-title">
                 <p>自动保存于本机</p>
-                <h2>我的卡组</h2>
+                <label className="deck-name-field">
+                  <input
+                    aria-label="卡组名称"
+                    value={deckName}
+                    onChange={(event) => setDeckName(limitDeckName(event.target.value))}
+                    onBlur={() => setDeckName(resolvedDeckName(deckName))}
+                  />
+                  <span>{Array.from(deckName).length}/{maxDeckNameLength}</span>
+                </label>
               </div>
               <div className="deck-panel-actions">
                 <button
@@ -644,7 +688,7 @@ export function CardApp() {
             <div className="deck-image-modal-header">
               <div>
                 <p>卡组已生成</p>
-                <h2>卡组缩略图</h2>
+                <h2>{resolvedDeckName(deckName)}</h2>
               </div>
               <button
                 className="modal-close"
@@ -659,7 +703,11 @@ export function CardApp() {
             </div>
             <div className="deck-image-actions">
               <span>图片中已标注每种单卡的投入数量</span>
-              <a className="download-button" href={deckImage} download="正面对决S1-我的卡组.png">
+              <a
+                className="download-button"
+                href={deckImage}
+                download={deckDownloadName(deckName)}
+              >
                 下载 PNG
               </a>
             </div>

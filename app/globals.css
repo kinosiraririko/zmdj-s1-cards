@@ -506,8 +506,40 @@ input:focus-visible {
   margin-bottom: 16px;
 }
 
-.deck-panel-header h2 {
+.deck-title {
+  min-width: 0;
+  flex: 1;
+}
+
+.deck-name-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  width: min(210px, 100%);
+  margin-top: 3px;
+  border-bottom: 1px solid #42546c;
+}
+
+.deck-name-field:focus-within {
+  border-color: var(--gold);
+}
+
+.deck-name-field input {
+  min-width: 0;
+  padding: 2px 4px 5px 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
   font-size: 22px;
+  font-weight: 700;
+}
+
+.deck-name-field span {
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
 }
 
 .deck-panel-actions {
