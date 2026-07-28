@@ -668,9 +668,18 @@ export function CardApp() {
               <p>
                 {selected.type} · {selected.cost === null ? "无费用" : `${selected.cost} 费`}
               </p>
-              <button className="primary-button" onClick={() => addCard(selected)}>
-                + 加入当前卡组
-              </button>
+              <div className="card-modal-actions">
+                <button
+                  className="ghost-button"
+                  onClick={() => removeCard(selected)}
+                  disabled={!deck[selected.id]}
+                >
+                  − 移除一张
+                </button>
+                <button className="primary-button" onClick={() => addCard(selected)}>
+                  + 加入一张
+                </button>
+              </div>
             </div>
           </section>
         </div>
