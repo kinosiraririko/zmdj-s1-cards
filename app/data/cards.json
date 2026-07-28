@@ -157,7 +157,7 @@
     "name": "马失前蹄",
     "color": "林",
     "cost": 3,
-    "type": "角色",
+    "type": "锦囊",
     "image": "/cards/林/005_马失前蹄.webp",
     "series": "水墨传世"
   },
@@ -202,7 +202,7 @@
     "name": "回马枪",
     "color": "山",
     "cost": 3,
-    "type": "角色",
+    "type": "锦囊",
     "image": "/cards/山/004_回马枪.webp",
     "series": "水墨传世"
   },
@@ -256,7 +256,7 @@
     "name": "雷轰电掣",
     "color": "雷",
     "cost": 2,
-    "type": "角色",
+    "type": "锦囊",
     "image": "/cards/雷/004_雷轰电掣.webp",
     "series": "水墨传世"
   },
@@ -328,7 +328,7 @@
     "name": "三足鼎立",
     "color": "雷",
     "cost": 4,
-    "type": "角色",
+    "type": "锦囊",
     "image": "/cards/雷/012_三足鼎立.webp",
     "series": "原画"
   },
@@ -571,7 +571,7 @@
     "name": "虎豹良驹",
     "color": "雷",
     "cost": 2,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/雷/039_虎豹良驹.webp",
     "series": "原画"
   },
@@ -643,7 +643,7 @@
     "name": "骏马",
     "color": "雷",
     "cost": 1,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/雷/047_骏马.webp",
     "series": "原画"
   },
@@ -1039,7 +1039,7 @@
     "name": "马跃檀溪的卢口",
     "color": "阴",
     "cost": 4,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/阴/046_马跃檀溪的卢口.webp",
     "series": "原画"
   },
@@ -1273,7 +1273,7 @@
     "name": "臂甲",
     "color": "山",
     "cost": 2,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/山/027_臂甲.webp",
     "series": "原画"
   },
@@ -1363,7 +1363,7 @@
     "name": "汉官印",
     "color": "山",
     "cost": 4,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/山/037_汉官印.webp",
     "series": "原画"
   },
@@ -1597,7 +1597,7 @@
     "name": "踏焰嘶风·赤兔",
     "color": "火",
     "cost": 5,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/火/018_踏焰嘶风·赤兔.webp",
     "series": "原画"
   },
@@ -1723,7 +1723,7 @@
     "name": "丹书铁券",
     "color": "火",
     "cost": 2,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/火/032_丹书铁券.webp",
     "series": "原画"
   },
@@ -1957,7 +1957,7 @@
     "name": "讨董文",
     "color": "林",
     "cost": 2,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/林/013_讨董文.webp",
     "series": "原画"
   },
@@ -2011,7 +2011,7 @@
     "name": "围剿",
     "color": "林",
     "cost": 2,
-    "type": "角色",
+    "type": "锦囊",
     "image": "/cards/林/019_围剿.webp",
     "series": "原画"
   },
@@ -2227,7 +2227,7 @@
     "name": "练兵",
     "color": "林",
     "cost": 2,
-    "type": "角色",
+    "type": "锦囊",
     "image": "/cards/林/043_练兵.webp",
     "series": "原画"
   },
@@ -2254,7 +2254,7 @@
     "name": "马失前蹄",
     "color": "林",
     "cost": 3,
-    "type": "角色",
+    "type": "锦囊",
     "image": "/cards/林/046_马失前蹄_2.webp",
     "series": "原画"
   },
@@ -2461,7 +2461,7 @@
     "name": "战马",
     "color": "风",
     "cost": 1,
-    "type": "角色",
+    "type": "装备",
     "image": "/cards/风/024_战马.webp",
     "series": "原画"
   },
