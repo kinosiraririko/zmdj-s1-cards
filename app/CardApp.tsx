@@ -216,31 +216,36 @@ async function createDeckThumbnail(
   totals: { commander: number; tactics: number; main: number },
   deckName: string,
 ) {
+  const commanderAndTactics = deckCards.filter(({ card }) => {
+    const bucket = bucketFor(card);
+    return bucket === "commander" || bucket === "tactics";
+  });
+  const mainDeck = deckCards.filter(({ card }) => bucketFor(card) === "main");
   const sections = [
     {
-      title: "统帅",
-      summary: `${totals.commander}/1`,
-      items: deckCards.filter(({ card }) => bucketFor(card) === "commander"),
-    },
-    {
-      title: "兵法",
-      summary: `${totals.tactics}/12`,
-      items: deckCards.filter(({ card }) => bucketFor(card) === "tactics"),
+      title: "统帅 / 兵法",
+      summary: `统帅 ${totals.commander}/1 · 兵法 ${totals.tactics}/12`,
+      items: commanderAndTactics,
+      columns: 7,
+      cardWidth: 132,
+      cardHeight: 185,
+      columnGap: 28,
+      rowHeight: 234,
     },
     {
       title: "主卡组",
       summary: `${totals.main}/40`,
-      items: deckCards.filter(({ card }) => bucketFor(card) === "main"),
+      items: mainDeck,
+      columns: 6,
+      cardWidth: 160,
+      cardHeight: 224,
+      columnGap: 24,
+      rowHeight: 272,
     },
   ].filter((section) => section.items.length > 0);
 
   const width = 1200;
-  const columns = 6;
   const padding = 54;
-  const cardWidth = 160;
-  const cardHeight = 224;
-  const columnGap = 24;
-  const rowHeight = 272;
   const sectionHeaderHeight = 52;
   const sectionGap = 28;
   const headerHeight = 160;
@@ -251,7 +256,7 @@ async function createDeckThumbnail(
       (sum, section) =>
         sum +
         sectionHeaderHeight +
-        Math.ceil(section.items.length / columns) * rowHeight +
+        Math.ceil(section.items.length / section.columns) * section.rowHeight +
         sectionGap,
       0,
     ) +
@@ -309,40 +314,53 @@ async function createDeckThumbnail(
     );
 
     section.items.forEach(({ card, count }, index) => {
-      const column = index % columns;
-      const row = Math.floor(index / columns);
-      const x = padding + column * (cardWidth + columnGap);
-      const cardY = y + row * rowHeight;
+      const column = index % section.columns;
+      const row = Math.floor(index / section.columns);
+      const x = padding + column * (section.cardWidth + section.columnGap);
+      const cardY = y + row * section.rowHeight;
 
       context.fillStyle = "#1b2737";
-      context.fillRect(x - 4, cardY - 4, cardWidth + 8, cardHeight + 50);
-      context.drawImage(images[index], x, cardY, cardWidth, cardHeight);
+      context.fillRect(
+        x - 4,
+        cardY - 4,
+        section.cardWidth + 8,
+        section.cardHeight + 50,
+      );
+      context.drawImage(
+        images[index],
+        x,
+        cardY,
+        section.cardWidth,
+        section.cardHeight,
+      );
 
       context.fillStyle = "#315d9e";
-      context.fillRect(x + cardWidth - 52, cardY + 8, 44, 34);
+      context.fillRect(x + section.cardWidth - 52, cardY + 8, 44, 34);
       context.fillStyle = "#ffffff";
       context.font = '800 20px "Microsoft YaHei UI", sans-serif';
       context.textAlign = "center";
-      context.fillText(`×${count}`, x + cardWidth - 30, cardY + 32);
+      context.fillText(`×${count}`, x + section.cardWidth - 30, cardY + 32);
 
       context.fillStyle = "#f2f5fa";
       context.font = '700 16px "Microsoft YaHei UI", sans-serif';
       context.textAlign = "left";
       context.fillText(
-        fitCanvasText(context, card.name, cardWidth - 8),
+        fitCanvasText(context, card.name, section.cardWidth - 8),
         x,
-        cardY + cardHeight + 24,
+        cardY + section.cardHeight + 24,
       );
       context.fillStyle = "#8799b0";
       context.font = '600 13px "Microsoft YaHei UI", sans-serif';
       context.fillText(
         `${card.color} · ${card.type}${card.cost === null ? "" : ` · ${card.cost}费`}`,
         x,
-        cardY + cardHeight + 43,
+        cardY + section.cardHeight + 43,
       );
     });
 
-    y += Math.ceil(section.items.length / columns) * rowHeight + sectionGap;
+    y +=
+      Math.ceil(section.items.length / section.columns) * section.rowHeight +
+      sectionGap;
   }
 
   context.fillStyle = "#71839a";
