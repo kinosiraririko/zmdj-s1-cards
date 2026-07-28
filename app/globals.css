@@ -422,7 +422,7 @@ input:focus-visible {
 
 .card-caption {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 34px;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: 6px;
   min-height: 54px;
@@ -455,18 +455,42 @@ input:focus-visible {
   font-size: 10px;
 }
 
-.add-button {
+.card-tile-actions {
+  display: grid;
+  grid-template-columns: repeat(2, 34px);
+  gap: 4px;
+}
+
+.add-button,
+.remove-button {
   width: 34px;
   height: 34px;
-  border: 1px solid #3d5f8b !important;
-  background: #1d3c67 !important;
   color: #fff;
   font-size: 20px;
   line-height: 1;
 }
 
+.add-button {
+  border: 1px solid #3d5f8b !important;
+  background: #1d3c67 !important;
+}
+
 .add-button:hover {
   background: #2c5794 !important;
+}
+
+.remove-button {
+  border: 1px solid #6a4b52 !important;
+  background: #35232b !important;
+}
+
+.remove-button:hover:not(:disabled) {
+  background: #57313d !important;
+}
+
+.remove-button:disabled {
+  cursor: default;
+  opacity: 0.32;
 }
 
 .builder-layout {

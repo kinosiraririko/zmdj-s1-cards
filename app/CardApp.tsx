@@ -539,6 +539,7 @@ export function CardApp() {
             cards={filteredCards}
             deck={deck}
             onAdd={addCard}
+            onRemove={removeCard}
             onSelect={setSelected}
           />
         </div>
@@ -557,6 +558,7 @@ export function CardApp() {
               cards={filteredCards}
               deck={deck}
               onAdd={addCard}
+              onRemove={removeCard}
               onSelect={setSelected}
               compact
             />
@@ -733,12 +735,14 @@ function CardGrid({
   cards,
   deck,
   onAdd,
+  onRemove,
   onSelect,
   compact = false,
 }: {
   cards: Card[];
   deck: Record<string, number>;
   onAdd: (card: Card) => void;
+  onRemove: (card: Card) => void;
   onSelect: (card: Card) => void;
   compact?: boolean;
 }) {
@@ -767,14 +771,25 @@ function CardGrid({
                 {card.type} · {card.cost === null ? "无费" : `${card.cost}费`}
               </small>
             </button>
-            <button
-              className="add-button"
-              onClick={() => onAdd(card)}
-              aria-label={`加入${card.name}`}
-              title="加入卡组"
-            >
-              +
-            </button>
+            <div className="card-tile-actions">
+              <button
+                className="remove-button"
+                onClick={() => onRemove(card)}
+                disabled={!deck[card.id]}
+                aria-label={`移除一张${card.name}`}
+                title="移除一张"
+              >
+                −
+              </button>
+              <button
+                className="add-button"
+                onClick={() => onAdd(card)}
+                aria-label={`加入${card.name}`}
+                title="加入卡组"
+              >
+                +
+              </button>
+            </div>
           </div>
         </article>
       ))}
