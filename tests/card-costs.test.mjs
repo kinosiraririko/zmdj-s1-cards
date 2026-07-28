@@ -54,6 +54,13 @@ test("alternate art cards have consistent costs", () => {
   }
 });
 
+test("card colors match their image library folders", () => {
+  for (const card of cards) {
+    const folder = card.image.match(/^\/cards\/([^/]+)\//)?.[1];
+    assert.equal(folder, card.color, `${card.name} is filed under the wrong color`);
+  }
+});
+
 test("reported cost regressions stay corrected", () => {
   for (const name of ["奔战万里·吴懿", "将门虎女·关银屏"]) {
     const matchingCards = cards.filter((card) => card.name === name);

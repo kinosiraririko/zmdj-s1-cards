@@ -337,10 +337,10 @@ input:focus-visible {
   content: "";
 }
 
-.wind { color: #65b9d0; }
+.wind { color: #d6a450; }
 .forest { color: #63bb78; }
 .fire { color: #e96e5f; }
-.mountain { color: #d6a450; }
+.mountain { color: #65b9d0; }
 .thunder { color: #8d83e8; }
 .shadow { color: #c17bd0; }
 
