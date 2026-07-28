@@ -8,6 +8,7 @@
   "scripts": {
     "dev": "node scripts/run-vinext.mjs dev",
     "build": "node scripts/run-vinext.mjs build",
+    "build:offline": "vite build --config vite.offline.config.ts",
     "build:tencent": "vite build --config vite.tencent.config.ts",
     "preview:tencent": "vite preview --config vite.tencent.config.ts",
     "start": "node scripts/run-vinext.mjs start",
